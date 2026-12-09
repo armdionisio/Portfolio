@@ -1,212 +1,141 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Dionísio Hebo - Étudiant en Génie Électrique et Systèmes Embarqués">
-  <title>Dionísio Hebo | Électronique & Systèmes Embarqués</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="theme.css">
-  <style>
-    /* Pequenos ajustes de utilitário que podem ser movidos para o theme.css */
-    .mt-14 { margin-top: 14px; }
-    .mt-18 { margin-top: 18px; }
-    .max-w-60 { max-width: 60ch; }
-    .p-30 { padding: 30px; }
-    html { scroll-behavior: smooth; }
-    .project-card img {
-        width: 100%;           /* Força a imagem a ocupar toda a largura do cartão */
-        height: 250px;         /* Define uma altura fixa para todos os projetos ficarem alinhados */
-        object-fit: cover;     /* Faz a imagem preencher o espaço sem distorcer (corta as sobras) */
-        display: block;
-        border-top-left-radius: inherit;  /* Mantém os cantos arredondados do cartão */
-        border-top-right-radius: inherit;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dionísio Hebo — Portfolio BUT GEII</title>
+<meta name="claude:search" content="Portfolio d&#x27;un étudiant en BUT GEII (électronique et systèmes embarqués) à l&#x27;IUT de Bordeaux. Une carte électronique dessinée relie le diplôme aux compétences Concevoir, Vérifier, Maintenir et Implanter ; projets techniques avec photos et dossiers. Bilingue français et anglais.">
+<meta name="title-fr" content="Dionísio Hebo — Portfolio BUT GEII"><meta name="title-en" content="Dionísio Hebo — BUT GEII portfolio">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
-
-<header class="site-header">
-  <nav class="navbar">
-    <a class="brand" href="index.html">
-      <strong>Dionísio Hebo</strong>
-      <span>Électronique & Systèmes Embarqués</span>
-    </a>
-    <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">
-      <span aria-hidden="true">≡</span>
-    </button>
-    <div class="nav-links" data-nav>
-      <a class="active" href="index.html">Accueil</a>
-      <a href="about-me.html">Profil</a>
-      <a href="portfolio.html">Compétences GEII</a>
-      <a href="projets-personnels.html">Projets personnels</a>
-      <a href="angola.html">Angola</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-  </nav>
-</header>
-
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html" aria-current=page><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html"><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
 <main>
-  <section class="section">
-    <div class="container hero surface">
-      <div class="hero-copy">
-        <span class="eyebrow">Portfolio BUT GEII</span>
-        <div>
-          <h1>Dionísio Hebo</h1>
-          <p class="muted mt-14 max-w-60">
-            Étudiant en Génie Électrique et Informatique Industrielle à l’IUT de Bordeaux. 
-            Spécialisé en <strong>Électronique et Systèmes Embarqués</strong>, je conçois des solutions techniques alliant analyse fonctionnelle, prototypage et validation expérimentale.
-          </p>
-        </div>
-        <div class="chip-row">
-          <span class="chip">Conception électronique</span>
-          <span class="chip">Systèmes embarqués</span>
-          <span class="chip">Programmation C</span>
-          <span class="chip">Validation système</span>
-        </div>
-        <div class="button-row">
-          <a class="button" href="portfolio.html">Voir les Compétences GEII</a>
-          <a class="button-outline" href="assets/docs/cv_dionisio.pdf" target="_blank" rel="noopener noreferrer">Consulter le CV</a>
-        </div>
-      </div>
-      <div class="hero-visual card">
-        <img src="assets/profile_picture.jpg" alt="Illustration technique de Dionísio Hebo">
-        <div class="hero-grid"></div>
-      </div>
-    </div>
-  </section>
 
-  <section class="section">
-    <div class="container two-col">
-      <article class="surface p-30">
-        <span class="eyebrow">Positionnement</span>
-        <div class="timeline mt-18">
-          <div class="timeline-item">
-            <div class="tag">01 / Analyser</div>
-            <div>
-              <h3>Analyse fonctionnelle</h3>
-              <p class="muted">Identification des fonctions contraintes et des blocs structurels (Cycle en V).</p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="tag">02 / Concevoir</div>
-            <div>
-              <h3>Prototype matériel et logiciel</h3>
-              <p class="muted">Schématique, routage (PCB), développement de firmware et intégration système.</p>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="tag">03 / Vérifier</div>
-            <div>
-              <h3>Validation technique</h3>
-              <p class="muted">Tests unitaires, mesures à l'oscilloscope et conformité aux exigences.</p>
-            </div>
-          </div>
-        </div>
-      </article>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(42px,6vw,68px);margin-bottom:.25em}
+.hero .lead{font-size:clamp(18px,1.6vw,21px)}
+.pcb{width:100%;height:auto;filter:drop-shadow(0 24px 40px rgba(6,30,60,.35))}
+.pcb .lbl{font:700 20px "Barlow Semi Condensed",sans-serif;fill:#fff}
+.pcb .chiptxt{font:700 22px "Barlow Semi Condensed",sans-serif;fill:#fff}
+.pcb .chipsub{font:500 12px "Barlow",sans-serif;fill:#9fb0c3}
+.pcb .silk{font:600 11px "Barlow",sans-serif;fill:#ffffff66;letter-spacing:.5px}
+.pcb a:hover circle:first-of-type{filter:brightness(1.15)}
+.pulse{animation:run 3.2s linear infinite}
+@keyframes run{from{stroke-dashoffset:200}to{stroke-dashoffset:-220}}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:26px}
+.stats b{font:700 30px/1 "Barlow Semi Condensed",sans-serif;display:block;color:var(--blue)}
+.stats span{font-size:14px;color:var(--muted)}
+.ccard{display:flex;flex-direction:column;gap:6px;padding:20px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-top:6px solid var(--c);text-decoration:none;color:#e9f1fb}
+.ccard:hover{background:rgba(255,255,255,.1)}
+.ccard p{color:#b5c7db;margin:0;font-size:16px;font-weight:400}.ccard span{margin-top:auto;font-weight:600;color:#fff;padding-top:8px}
+.vflow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.vflow span{padding:8px 14px;border-radius:8px;background:var(--blue-soft);color:var(--blue-ink);font-weight:600}
+.vflow i{color:var(--muted);font-style:normal}
+</style>
+<section class="band"><div class="wrap hero">
+<div>
+<div class="kicker"><span class="fr">Portfolio BUT GEII · parcours ESE</span><span class="en">BUT GEII portfolio · ESE track</span></div>
+<h1>Dionísio Hebo</h1>
+<p class="lead"><span class="fr">Étudiant en Génie Électrique et Informatique Industrielle à l'IUT de Bordeaux, parcours <b>Électronique et Systèmes Embarqués</b>. Je conçois des cartes, j'écris le logiciel qui les pilote et je prouve par la mesure qu'elles répondent au cahier des charges.</span><span class="en">Electrical Engineering and Industrial Computing student at IUT de Bordeaux, <b>Electronics and Embedded Systems</b> track. I design boards, write the software that drives them and prove with measurements that they meet the specification.</span></p>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Mes compétences GEII</span><span class="en">My GEII skills</span></a><a class="btn ghost" href="projets.html"><span class="fr">Voir les projets</span><span class="en">See the projects</span></a><a class="btn ghost" href="assets/docs/cv_dionisio.pdf">CV ↗</a></div>
+<div class="stats"><div><b>6</b><span><span class="fr">projets techniques documentés</span><span class="en">documented engineering projects</span></span></div><div><b>4</b><span><span class="fr">compétences du référentiel</span><span class="en">framework skills</span></span></div><div><b>144 MHz</b><span><span class="fr">de l'antenne au radar passif</span><span class="en">from antenna to passive radar</span></span></div></div>
+</div>
+<div><svg class="pcb" viewBox="0 0 560 420" role="img" aria-label="Carte électronique : le BUT GEII relié aux quatre compétences">
+<rect x="6" y="6" width="548" height="408" rx="22" fill="var(--board)"/>
+<rect x="6" y="6" width="548" height="408" rx="22" fill="none" stroke="#ffffff22" stroke-width="2"/>
+<g stroke="#ffffff10" stroke-width="1"><path d="M46 6V414"/><path d="M86 6V414"/><path d="M126 6V414"/><path d="M166 6V414"/><path d="M206 6V414"/><path d="M246 6V414"/><path d="M286 6V414"/><path d="M326 6V414"/><path d="M366 6V414"/><path d="M406 6V414"/><path d="M446 6V414"/><path d="M486 6V414"/><path d="M526 6V414"/></g>
+<circle cx="200" cy="60" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="360" cy="60" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="280" cy="70" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="200" cy="370" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="360" cy="370" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="280" cy="360" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="40" cy="210" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="520" cy="210" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="150" cy="210" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/><circle cx="410" cy="210" r="4" fill="none" stroke="var(--trace)" stroke-width="2"/>
+<path d="M40 210 H150 M410 210 H520 M200 60 V120 M360 60 V120 M200 370 V300 M360 370 V300" stroke="var(--trace)" stroke-width="3" fill="none" opacity=".55"/>
+<a href="competences.html#concevoir"><path d="M232 178 H178 L120 120 V104" fill="none" stroke="var(--trace)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 178 H178 L120 120 V104" fill="none" stroke="#e3262d" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 400" class="pulse"/>
+<circle cx="96" cy="86" r="30" fill="#e3262d"/><circle cx="96" cy="86" r="30" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="96" cy="86" r="9" fill="#0b2a49"/>
+<text x="96" y="44" text-anchor="middle" class="fr lbl">Concevoir</text><text x="96" y="44" text-anchor="middle" class="en lbl">Design</text></a><a href="competences.html#implanter"><path d="M328 178 H382 L440 120 V104" fill="none" stroke="var(--trace)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M328 178 H382 L440 120 V104" fill="none" stroke="#16a04b" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 400" class="pulse"/>
+<circle cx="464" cy="86" r="30" fill="#16a04b"/><circle cx="464" cy="86" r="30" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="464" cy="86" r="9" fill="#0b2a49"/>
+<text x="464" y="44" text-anchor="middle" class="fr lbl">Implanter</text><text x="464" y="44" text-anchor="middle" class="en lbl">Implement</text></a><a href="competences.html#verifier"><path d="M232 242 H178 L120 300 V316" fill="none" stroke="var(--trace)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M232 242 H178 L120 300 V316" fill="none" stroke="#f39a4b" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 400" class="pulse"/>
+<circle cx="96" cy="334" r="30" fill="#f39a4b"/><circle cx="96" cy="334" r="30" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="96" cy="334" r="9" fill="#0b2a49"/>
+<text x="96" y="386" text-anchor="middle" class="fr lbl">Vérifier</text><text x="96" y="386" text-anchor="middle" class="en lbl">Verify</text></a><a href="competences.html#maintenir"><path d="M328 242 H382 L440 300 V316" fill="none" stroke="var(--trace)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M328 242 H382 L440 300 V316" fill="none" stroke="#f2c318" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 400" class="pulse"/>
+<circle cx="464" cy="334" r="30" fill="#f2c318"/><circle cx="464" cy="334" r="30" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+<circle cx="464" cy="334" r="9" fill="#0b2a49"/>
+<text x="464" y="386" text-anchor="middle" class="fr lbl">Maintenir</text><text x="464" y="386" text-anchor="middle" class="en lbl">Maintain</text></a>
+<rect x="232" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="232" y="248" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="248" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="248" y="248" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="264" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="264" y="248" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="280" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="280" y="248" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="296" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="296" y="248" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="312" y="158" width="6" height="14" rx="1" fill="#d8dee6"/><rect x="312" y="248" width="6" height="14" rx="1" fill="#d8dee6"/>
+<rect x="222" y="170" width="116" height="80" rx="8" fill="#101820"/><rect x="222" y="170" width="116" height="6" rx="3" fill="#ffffff14"/>
+<circle cx="236" cy="184" r="4" fill="#ffffff55"/>
+<text x="280" y="214" text-anchor="middle" class="chiptxt">BUT GEII</text>
+<text x="280" y="234" text-anchor="middle" class="chipsub">ESE · IUT Bordeaux</text>
+<text x="30" y="400" class="silk">DH_PORTFOLIO_v2</text><text x="530" y="400" text-anchor="end" class="silk">REV 2026</text>
+</svg><p class="note" style="text-align:center;margin:10px auto 0"><span class="fr">Cliquez sur une pastille pour ouvrir la compétence.</span><span class="en">Click a pad to open that skill.</span></p></div>
+</div></section>
 
-      <article class="surface hero-panel">
-        <span class="eyebrow">Méthode</span>
-        <h2 class="mt-14">Une approche structurée</h2>
-        <p class="muted mt-18">
-          Je privilégie la rigueur technique : chaque choix de composant est justifié. L’objectif est d'assurer une cohérence totale entre le besoin client et la réalisation finale.
-        </p>
-        <div class="code-box mt-18">besoin → fonctions → architecture → réalisation → validation</div>
-      </article>
-    </div>
-  </section>
+<section class="band deep"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel de compétences</span><span class="en">Skills framework</span></div>
+<h2><span class="fr">Quatre compétences, prouvées par des réalisations</span><span class="en">Four skills, backed by real work</span></h2>
+<p class="muted"><span class="fr">Le BUT GEII s'évalue par compétences. Chacune regroupe des apprentissages critiques (AC) ; mes projets en apportent les preuves.</span><span class="en">The BUT GEII is assessed by skill. Each one groups critical learning outcomes (AC); my projects provide the evidence.</span></p>
+<div class="grid g4" style="margin-top:24px"><a class="ccard c-concevoir" href="competences.html#concevoir" style="--c:#e3262d">
+<h3><span class="fr">Concevoir</span><span class="en">Design</span></h3><p><span class="fr">Concevoir la partie GEII d'un système : de l'analyse fonctionnelle au dossier de conception.</span><span class="en">Design the electrical and computing part of a system, from functional analysis to the design file.</span></p>
+<span>8/8 <span class="fr">AC illustrés</span><span class="en">outcomes evidenced</span></span></a><a class="ccard c-verifier" href="competences.html#verifier" style="--c:#f39a4b">
+<h3><span class="fr">Vérifier</span><span class="en">Verify</span></h3><p><span class="fr">Vérifier la partie GEII d'un système : plan d'essais, mesures, dysfonctionnements et conformité.</span><span class="en">Verify the electrical and computing part of a system: test plan, measurements, faults and compliance.</span></p>
+<span>6/8 <span class="fr">AC illustrés</span><span class="en">outcomes evidenced</span></span></a><a class="ccard c-maintenir" href="competences.html#maintenir" style="--c:#f2c318">
+<h3><span class="fr">Maintenir</span><span class="en">Maintain</span></h3><p><span class="fr">Maintenir un système en condition opérationnelle : diagnostic, maintenance corrective, préventive et améliorative.</span><span class="en">Keep a system in working order: diagnosis, corrective, preventive and improvement maintenance.</span></p>
+<span>3/8 <span class="fr">AC illustrés</span><span class="en">outcomes evidenced</span></span></a><a class="ccard c-implanter" href="competences.html#implanter" style="--c:#16a04b">
+<h3><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></h3><p><span class="fr">Implanter un système matériel et logiciel embarqué : fabrication, mise en service et dossier de conformité.</span><span class="en">Implement an embedded hardware and software system: manufacturing, commissioning and compliance file.</span></p>
+<span>5/5 <span class="fr">AC illustrés</span><span class="en">outcomes evidenced</span></span></a></div>
+</div></section>
 
-  <section class="section">
-    <div class="container">
-      <div style="display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap;margin-bottom:20px;">
-        <div>
-          <span class="eyebrow">Réalisations</span>
-          <h2 class="mt-14">Projets principaux</h2>
-        </div>
-        <a class="button-outline" href="portfolio.html">Vue complète des Compétences GEII</a>
-      </div>
+<section class="band"><div class="wrap">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px">
+<div><div class="kicker"><span class="fr">Réalisations récentes</span><span class="en">Recent work</span></div><h2><span class="fr">Projets à la une</span><span class="en">Featured projects</span></h2></div>
+<a class="btn ghost" href="projets.html"><span class="fr">Les 6 projets</span><span class="en">All 6 projects</span> →</a></div>
+<div class="grid g3" style="margin-top:24px"><a class="card" href="project6.html" data-comps="concevoir implanter">
+<div class="media"><img src="assets/img/graves-azimuts.png" alt="Radar passif GRAVES" loading="lazy"></div>
+<div class="body"><span class="note">Projet tutoré BUT3</span><h3><span class="fr">Radar passif GRAVES</span><span class="en">GRAVES passive radar</span></h3><p><span class="fr">Réception des échos du radar GRAVES à 143,05 MHz avec deux USRP et un KrakenSDR, et estimation de l'angle d'arrivée.</span><span class="en">Receiving GRAVES radar echoes at 143.05 MHz with two USRPs and a KrakenSDR, and estimating the angle of arrival.</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"><span class="chip c-concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></span> <span class="chip c-implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></span></div>
+<span class="more"><span class="fr">Voir le projet →</span><span class="en">View project →</span></span></div></a><a class="card" href="project5.html" data-comps="concevoir verifier implanter">
+<div class="media"><img src="assets/img/jrc-carte.jpg" alt="Jeu de rapidité collaboratif (JRC)" loading="lazy"></div>
+<div class="body"><span class="note">SAÉ BUT3</span><h3><span class="fr">Jeu de rapidité collaboratif (JRC)</span><span class="en">Collaborative reaction game (JRC)</span></h3><p><span class="fr">Module joueur : carte ATmega328P, LED RGB, buzzer et USB-UART, de la conception à la carte CMS soudée.</span><span class="en">Player module: ATmega328P board, RGB LEDs, buzzer and USB-UART, from design to the soldered SMD board.</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"><span class="chip c-concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></span> <span class="chip c-verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></span> <span class="chip c-implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></span></div>
+<span class="more"><span class="fr">Voir le projet →</span><span class="en">View project →</span></span></div></a><a class="card" href="project4.html" data-comps="concevoir verifier implanter">
+<div class="media"><img src="assets/img/cdr-antenne.jpg" alt="Challenge radiogoniométrie (CDR)" loading="lazy"></div>
+<div class="body"><span class="note">SAÉ</span><h3><span class="fr">Challenge radiogoniométrie (CDR)</span><span class="en">Radio direction-finding challenge (CDR)</span></h3><p><span class="fr">Antenne directive HB9CV pour la bande 144 MHz, simulée, adaptée, validée au VNA puis mise en service.</span><span class="en">HB9CV directional antenna for the 144 MHz band: simulated, matched, validated on a VNA, then commissioned.</span></p>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"><span class="chip c-concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></span> <span class="chip c-verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></span> <span class="chip c-implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></span></div>
+<span class="more"><span class="fr">Voir le projet →</span><span class="en">View project →</span></span></div></a></div>
+</div></section>
 
-      <div class="project-grid">
-        <article class="project-card card">
-          <img src="assets/projects/sumo.png" alt="Robot Mini-Sumo autonome">
-          <div class="project-body">
-            <h3>Robot Mini-Sumo</h3>
-            <p class="muted">Projet d’équipe : conception complète d'un robot autonome, de la stratégie de combat au routage de la carte de puissance.</p>
-            <div class="chip-row">
-              <span class="chip">ATMEGA328P</span>
-              <span class="chip">Pont en H</span>
-              <span class="chip">Capteurs IR</span>
-            </div>
-            <div class="project-footer">
-              <a class="button" href="project1.html">Détails</a>
-              <a class="button-outline" href="assets/docs/B1_DDC_EQ12_V1.docx.pdf" target="_blank" rel="noopener noreferrer">DDC PDF</a>
-            </div>
-          </div>
-        </article>
+<section class="band alt"><div class="wrap split">
+<div><div class="kicker"><span class="fr">Méthode</span><span class="en">Method</span></div><h2><span class="fr">Une démarche en cycle en V</span><span class="en">A V-model approach</span></h2>
+<p><span class="fr">Chaque choix de composant est rattaché à une exigence du cahier des charges. L'objectif : une cohérence totale entre le besoin du client et la carte livrée, documentée pour être reproduite.</span><span class="en">Every component choice is tied to a requirement of the specification. The goal: full consistency between the client's need and the delivered board, documented so it can be reproduced.</span></p>
+<div class="vflow"><span><span class="fr">Besoin</span><span class="en">Need</span></span><i>→</i><span>CDC</span><i>→</i><span><span class="fr">Architecture</span><span class="en">Architecture</span></span><i>→</i><span>DDC</span><i>→</i><span>DDF</span><i>→</i><span>DDV</span></div>
+<p class="note" style="margin-top:12px"><span class="fr">CDC : cahier des charges · DDC : dossier de conception · DDF : dossier de fabrication · DDV : dossier de validation</span><span class="en">CDC: specification · DDC: design file · DDF: manufacturing file · DDV: validation file</span></p></div>
+<div><div class="kicker"><span class="fr">Profil</span><span class="en">About</span></div><h2><span class="fr">Au-delà de l'école</span><span class="en">Beyond school</span></h2>
+<p><span class="fr">Station météo connectée sur ESP32, assistant vocal sous Linux, et une passion pour la radio logicielle. Je viens d'Angola, je vis à Bordeaux, et je cherche des défis où la rigueur et la documentation comptent.</span><span class="en">A connected ESP32 weather station, a voice assistant on Linux, and a passion for software-defined radio. I come from Angola, live in Bordeaux, and look for challenges where rigour and documentation matter.</span></p>
+<div class="btns"><a class="btn ghost" href="projets-personnels.html"><span class="fr">Projets personnels</span><span class="en">Side projects</span></a><a class="btn ghost" href="about-me.html"><span class="fr">En savoir plus</span><span class="en">Learn more</span></a><a class="btn ghost" href="angola.html">Angola</a></div></div>
+</div></section>
 
-        <article class="project-card card">
-          <img src="assets/projects/antenne.jpg" alt="Antenne de Radiogoniométrie HB9CV">
-          <div class="project-body">
-            <h3>Challenge Radiogoniométrie</h3>
-            <p class="muted">Conception et validation d'une antenne directive HB9CV pour la localisation radio sur la bande 144 MHz, couplée à une clé RTL-SDR.</p>
-            <div class="chip-row">
-              <span class="chip">Antenne HB9CV</span>
-              <span class="chip">RTL-SDR</span>
-              <span class="chip">GNU Radio</span>
-            </div>
-            <div class="project-footer">
-              <a class="button" href="project4.html">Détails</a>
-              <a class="button-outline" href="assets/docs/EQ_107_DDC v2.1-1.pdf" target="_blank" rel="noopener noreferrer">DDC PDF</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
-    <div class="container contact-grid">
-      <article class="surface contact-card">
-        <span class="eyebrow">Profil</span>
-        <h2 class="mt-14">Approche de travail</h2>
-        <p class="muted mt-14">
-          Passionné par l'intégration matériel/logiciel, je recherche des défis techniques où la précision et la documentation sont primordiales.
-        </p>
-        <div class="contact-links">
-          <!-- <a class="contact-link" href="about-me.html">En savoir plus</a> -->
-          <a class="contact-link" href="assets/docs/cv_dionisio.pdf" target="_blank" rel="noopener noreferrer">CV PDF</a>
-        </div>
-      </article>
-
-      <article class="surface contact-card">
-        <span class="eyebrow">Ouverture</span>
-        <h2 class="mt-14">Angola : Culture & Nature</h2>
-        <p class="muted mt-14">
-          Découvrez une facette plus personnelle à travers mon pays d'origine : paysages emblématiques et symboles de l'Angola.
-        </p>
-        <div class="contact-links">
-          <a class="contact-link" href="angola.html">Découvrir l'Angola</a>
-        </div>
-      </article>
-    </div>
-  </section>
 </main>
-
-<footer class="footer">
-  <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
-    <span>Dionísio Hebo — Portfolio Professionnel</span>
-    <div class="social-links">
-      <a href="https://www.linkedin.com/in/dionisio-hebo" target="_blank" rel="noopener" style="margin-left: 15px; text-decoration: none;">LinkedIn</a>
-      <a href="https://github.com/armdionisio" target="_blank" rel="noopener" style="margin-left: 15px; text-decoration: none;">GitHub</a>
-    </div>
-  </div>
-</footer>
-
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

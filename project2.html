@@ -1,171 +1,63 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Développement C et pilotage de bras robotique via Raspberry Pi par Dionísio Hebo.">
-  <title>Projet Informatique Industrielle | Dionísio Hebo</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css">
-  <style>
-    /* Estilos para a estrutura de detalhes técnicos */
-    .detail-layout { display: flex; gap: 30px; align-items: flex-start; }
-    
-    .side-list {
-      position: sticky;
-      top: 100px;
-      width: 260px;
-      min-width: 260px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      padding: 20px;
-    }
-    
-    .side-list a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-weight: 500;
-      font-size: 0.85rem;
-      transition: all 0.3s;
-      border-left: 2px solid transparent;
-      padding-left: 10px;
-    }
-    
-    .side-list a:hover { 
-      color: var(--primary-color); 
-      border-left: 2px solid var(--primary-color);
-    }
-    
-    .detail-stack { flex-grow: 1; display: flex; flex-direction: column; gap: 24px; }
-    .detail-section { padding: 30px; }
-    
-    .code-inline {
-      background: #f4f4f4;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-family: monospace;
-      color: #d63384;
-    }
-
-    .tech-list { list-style: none; padding: 0; margin-top: 15px; }
-    .tech-list li { margin-bottom: 12px; padding-left: 25px; position: relative; }
-    .tech-list li::before { content: "•"; position: absolute; left: 8px; color: var(--primary-color); font-weight: bold; }
-
-    @media (max-width: 768px) {
-      .detail-layout { flex-direction: column; }
-      .side-list { position: static; width: 100%; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commande d'un bras robotique — Dionísio Hebo</title>
+<meta name="claude:search" content="Page projet du portfolio GEII : Commande d&#x27;un bras robotique. Bras 4 axes piloté par Raspberry Pi en langage C (pigpio) avec liaison série UART. Photos, figures des dossiers techniques et compétences du référentiel validées.">
+<meta name="title-fr" content="Commande d&#x27;un bras robotique — Dionísio Hebo"><meta name="title-en" content="Robotic arm control — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html" aria-current=page><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a class="brand" href="index.html"><strong>Dionísio Hebo</strong><span>Électronique & Systèmes Embarqués</span></a>
-    <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-    <div class="nav-links" data-nav>
-      <a href="index.html">Accueil</a>
-      <a href="about-me.html">Profil</a>
-      <a href="portfolio.html">Compétences GEII</a>
-      <a class="active" href="portfolio.html">Compétences GEII</a>
-      <a href="projets-personnels.html">Projets personnels</a>
-      <a href="angola.html">Angola</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-  </nav>
-</header>
-
-<main class="section">
-  <div class="container">
-    <a href="portfolio.html" style="text-decoration: none; font-weight: 600; font-size: 0.9rem; color: #666;">← Retour aux Compétences GEII</a>
-    
-    <div class="surface page-hero" style="margin-top: 20px; padding: 40px;">
-      <span class="eyebrow">Systèmes Embarqués Linux</span>
-      <h1 style="margin-top:16px;">Informatique Industrielle : Commande Robotique</h1>
-      <p class="muted" style="margin-top:16px; max-width:75ch; line-height:1.6;">
-        Pilotage d'un bras articulé à 4 axes via une <strong>Raspberry Pi</strong>. Développement d'un firmware en <strong>Langage C</strong> exploitant la bibliothèque <span class="code-inline">pigpio</span> pour la gestion du temps réel et de la communication série.
-      </p>
-      <div class="button-row" style="margin-top:20px;">
-        <a class="button" href="assets/docs/HEBO_B1b_Info_Indus (1).pdf" target="_blank" rel="noopener">Consulter le Rapport Technique (PDF)</a>
-      </div>
-    </div>
-
-    <div class="detail-layout" style="margin-top:30px;">
-      <!-- Sidebar de navegação -->
-      <aside class="surface side-list card">
-        <h4 style="margin-bottom: 10px; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px;">Sommaire technique</h4>
-        <a href="#synthese">Objectifs du TP</a>
-        <a href="#gpio">GPIO & pigpio</a>
-        <a href="#serie">Liaison UART / Série</a>
-        <a href="#application">Logiciel en C</a>
-        <a href="#servos">Commande Servo</a>
-        <a href="#prehenseur">Cinématique & Résultats</a>
-      </aside>
-
-      <!-- Conteúdo principal -->
-      <div class="detail-stack">
-        
-        <section class="detail-section surface" id="synthese">
-          <span class="eyebrow">Résumé</span>
-          <h2 style="margin-top:14px;">Objectif du travail</h2>
-          <p class="muted" style="margin-top:16px;">
-            L'enjeu de ce projet était de construire une stack logicielle complète : de l'accès matériel (Low-level) à l'interface utilisateur via terminal, permettant un positionnement précis du préhenseur robotique.
-          </p>
-        </section>
-
-        <section class="detail-section surface" id="gpio">
-          <span class="eyebrow">Hardware</span>
-          <h2 style="margin-top:14px;">Gestion des GPIO</h2>
-          <ul class="tech-list">
-            <li>Configuration des registres de sortie pour les signaux PWM.</li>
-            <li>Utilisation de la bibliothèque <span class="code-inline">pigpio</span> pour garantir une gigue (jitter) minimale sur les servomoteurs.</li>
-            <li>Séquence d'initialização sécurisée (Homing) pour éviter les collisions mécaniques au démarrage.</li>
-          </ul>
-        </section>
-
-        <section class="detail-section surface" id="serie">
-          <span class="eyebrow">Protocoles</span>
-          <h2 style="margin-top:14px;">Liaison Série (UART)</h2>
-          <p class="muted">Mise en œuvre d'une communication robuste entre la Raspberry Pi et une station Windows :</p>
-          <ul class="tech-list">
-            <li><strong>Paramètres :</strong> 19200 bauds, 8N1 (8 bits data, No parity, 1 stop bit).</li>
-            <li><strong>Interface :</strong> Utilisation de <span class="code-inline">/dev/ttyUSB0</span> sous Linux et Hterm sous Windows.</li>
-            <li>Transmission de trames ASCII paramétrées pour le pilotage à distance.</li>
-          </ul>
-        </section>
-
-        <section class="detail-section surface" id="application">
-          <span class="eyebrow">Programmation</span>
-          <h2 style="margin-top:14px;">Applications C développées</h2>
-          <p class="muted">Développement modulaire incluant :</p>
-          <ul class="tech-list">
-            <li>Parsing de chaînes de caractères pour extraire les angles de consigne.</li>
-            <li>Gestion des erreurs de saisie pour protéger l'intégrité physique du bras.</li>
-            <li>Optimisation des boucles de contrôle pour une réponse fluide du système.</li>
-          </ul>
-        </section>
-
-        <section class="detail-section surface" id="prehenseur">
-          <span class="eyebrow">Validation</span>
-          <h2 style="margin-top:14px;">Positionnement du préhenseur</h2>
-          <p class="muted" style="margin-top:16px;">
-            Le succès du projet a été validé par l'exécution de séquences de mouvements complexes (Pick and Place). Ce travail démontre ma capacité à lier <strong>algorithmique logicielle</strong> e <strong>contraintes physiques</strong> de la robotique industrielle.
-          </p>
-        </section>
-
-      </div>
-    </div>
-  </div>
+<section class="band"><div class="wrap">
+<a class="back" href="projets.html">← <span class="fr">Tous les projets</span><span class="en">All projects</span></a>
+<div class="phero"><div>
+<div class="kicker">TP</div>
+<h1><span class="fr">Commande d'un bras robotique</span><span class="en">Robotic arm control</span></h1>
+<p><span class="fr">Pilotage d'un bras articulé à 4 axes via une Raspberry Pi : firmware en langage C avec la bibliothèque pigpio pour le temps réel et la communication série.</span><span class="en">Controlling a four-axis articulated arm from a Raspberry Pi: C firmware using the pigpio library for real-time control and serial communication.</span></p>
+<ul class="tags"><li>Raspberry Pi</li><li>C</li><li>pigpio</li><li>UART</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><a class="chip c-concevoir" href="competences.html#concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></a> <a class="chip c-verifier" href="competences.html#verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></a> <a class="chip c-maintenir" href="competences.html#maintenir"><i></i><span class="fr">Maintenir</span><span class="en">Maintain</span></a></div>
+<div class="btns"><a class="btn" href="assets/docs/BrasRobot_Rapport.pdf"><span class="fr">Rapport technique</span><span class="en">Technical report</span> ↗</a></div>
+</div><img src="assets/img/bras-robot.jpg" alt="Commande d&#x27;un bras robotique"></div>
+<div class="facts"><div><b>Raspberry Pi</b><span><span class="fr">cible Linux</span><span class="en">Linux target</span></span></div><div><b>4</b><span><span class="fr">axes servomoteurs</span><span class="en">servo axes</span></span></div><div><b>19 200</b><span><span class="fr">bauds, 8N1</span><span class="en">baud, 8N1</span></span></div><div><b>C</b><span><span class="fr">pigpio</span><span class="en">pigpio</span></span></div></div>
+</div></section>
+<nav class="toc" aria-label="Sections"><a href="#objectif"><span class="fr">Objectif</span><span class="en">Goal</span></a><a href="#essais"><span class="fr">Essais</span><span class="en">Tests</span></a><a href="#ac"><span class="fr">Compétences validées</span><span class="en">Skills demonstrated</span></a></nav>
+<section class="band" id="objectif"><div class="wrap"><div class="kicker"><span class="fr">Objectif</span><span class="en">Goal</span></div><h2><span class="fr">Une pile logicielle complète, du GPIO au terminal</span><span class="en">A full software stack, from GPIO to terminal</span></h2>
+<div class="split"><div><p><span class="fr">L'enjeu était de construire une pile logicielle complète : de l'accès matériel bas niveau jusqu'à l'interface utilisateur dans le terminal, pour positionner précisément le préhenseur du bras.</span><span class="en">The goal was to build a full software stack: from low-level hardware access up to a terminal user interface, to position the arm's gripper precisely.</span></p>
+<h3>GPIO & pigpio</h3><ul class="clean"><li><span class="fr">Configuration des sorties pour les signaux PWM des servomoteurs.</span><span class="en">Output configuration for the servo PWM signals.</span></li><li><span class="fr">Bibliothèque pigpio pour garantir une gigue minimale.</span><span class="en">pigpio library to keep jitter minimal.</span></li><li><span class="fr">Séquence d'initialisation sécurisée (homing) pour éviter les collisions au démarrage.</span><span class="en">Safe initialisation (homing) sequence to avoid collisions at start-up.</span></li></ul></div>
+<div><h3><span class="fr">Liaison série UART</span><span class="en">UART serial link</span></h3><ul class="clean"><li><span class="fr">Paramètres : 19 200 bauds, 8N1.</span><span class="en">Settings: 19,200 baud, 8N1.</span></li><li><span class="fr">Interface : /dev/ttyUSB0 sous Linux, Hterm sous Windows.</span><span class="en">Interface: /dev/ttyUSB0 on Linux, Hterm on Windows.</span></li><li><span class="fr">Trames ASCII paramétrées pour le pilotage à distance.</span><span class="en">Parameterised ASCII frames for remote control.</span></li></ul>
+<h3><span class="fr">Applications en C</span><span class="en">C applications</span></h3><ul class="clean"><li><span class="fr">Analyse des chaînes reçues pour extraire les angles de consigne.</span><span class="en">Parsing received strings to extract target angles.</span></li><li><span class="fr">Gestion des erreurs de saisie pour protéger la mécanique.</span><span class="en">Input error handling to protect the mechanics.</span></li></ul></div></div></div></section><section class="band alt" id="essais"><div class="wrap"><div class="kicker"><span class="fr">Essais & dysfonctionnements</span><span class="en">Tests & faults</span></div><h2><span class="fr">Vérifier, diagnostiquer, corriger</span><span class="en">Verify, diagnose, fix</span></h2>
+<div class="grid g3">
+<div class="proof" style="--c:var(--c-verifier)"><b><span class="fr">Procédure d'essai</span><span class="en">Test procedure</span></b><p><span class="fr">Validation de la chaîne série : Hterm relié par adaptateur USB/RS232 à /dev/ttyUSB0. Envoi de caractères simples, puis de paramètres entiers, et contrôle de l'action physique du servomoteur correspondant.</span><span class="en">Serial chain validation: Hterm connected through a USB/RS232 adapter to /dev/ttyUSB0. Single characters, then integer parameters, were sent and the matching servo's movement checked.</span></p></div>
+<div class="proof" style="--c:var(--c-verifier)"><b><span class="fr">Dysfonctionnement</span><span class="en">Fault</span></b><p><span class="fr">En imposant des positions par PWM, le comportement ne correspondait pas toujours à la mécanique (attendu vs obtenu) : le bras se déplaçait par saccades.</span><span class="en">When positions were imposed by PWM, behaviour did not always match the mechanics (expected vs obtained): the arm moved in jerks.</span></p></div>
+<div class="proof" style="--c:var(--c-maintenir)"><b><span class="fr">Correction</span><span class="en">Fix</span></b><p><span class="fr">Ajout de temporisations dans le code C pour laisser au bras le temps d'atteindre sa consigne, puis validation par des séquences « pick and place ».</span><span class="en">Delays were added to the C code so the arm could reach its target, then validated with pick-and-place sequences.</span></p></div></div></div></section>
+<section class="band alt" id="ac"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel BUT GEII</span><span class="en">BUT GEII framework</span></div>
+<h2><span class="fr">Apprentissages critiques démontrés</span><span class="en">Critical learning outcomes demonstrated</span></h2>
+<p class="muted"><span class="fr">Chaque ligne renvoie à un apprentissage critique du référentiel de compétences, prouvé par ce projet.</span><span class="en">Each line points to a learning outcome of the skills framework, evidenced by this project.</span></p>
+<div class="grid g2"><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.02</b> · <span class="fr">Réaliser un prototype pour des solutions techniques matériel et/ou logiciel</span><span class="en">Build a prototype for hardware and/or software solutions</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC12.01</b> · <span class="fr">Appliquer une procédure d'essais</span><span class="en">Apply a test procedure</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC12.02</b> · <span class="fr">Identifier un dysfonctionnement</span><span class="en">Identify a fault</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC12.03</b> · <span class="fr">Décrire un dysfonctionnement</span><span class="en">Describe a fault</span></div><div class="proof c-maintenir" style="--c:#f2c318"><b>AC23.02</b> · <span class="fr">Exécuter une opération de maintenance (corrective, préventive, améliorative)</span><span class="en">Carry out a maintenance operation (corrective, preventive, improvement)</span></div><div class="proof c-maintenir" style="--c:#f2c318"><b>AC23.03</b> · <span class="fr">Diagnostiquer un dysfonctionnement dans un système</span><span class="en">Diagnose a fault in a system</span></div><div class="proof c-maintenir" style="--c:#f2c318"><b>AC23.04</b> · <span class="fr">Identifier la cause racine du dysfonctionnement</span><span class="en">Identify the root cause of the fault</span></div></div>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Voir la matrice complète</span><span class="en">See the full matrix</span></a></div>
+</div></section>
 </main>
-
-<footer class="footer">
-  <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-</footer>
-
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

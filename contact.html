@@ -1,152 +1,53 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Contactez Dionísio Hebo pour des projets en électronique, systèmes embarqués ou robotique.">
-    <title>Contact | Dionísio Hebo</title>
-    <link rel="stylesheet" type="text/css" href="theme.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 40px;
-            margin-top: 30px;
-        }
-        .info-card {
-            padding: 30px;
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-        .contact-method {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            text-decoration: none;
-            color: inherit;
-            padding: 15px;
-            border-radius: 8px;
-            background: rgba(0,0,0,0.02);
-            transition: 0.3s;
-        }
-        .contact-method:hover {
-            background: rgba(0,0,0,0.05);
-            transform: translateX(5px);
-        }
-        .method-icon {
-            font-size: 1.5rem;
-            color: var(--primary-color);
-        }
-        .contact-form {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        input, textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            font-family: 'Montserrat', sans-serif;
-        }
-        textarea { height: 150px; resize: vertical; }
-        
-        @media (max-width: 768px) {
-            .contact-grid { grid-template-columns: 1fr; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Dionísio Hebo</title>
+<meta name="claude:search" content="Page contact : email, LinkedIn, GitHub et formulaire de message rapide pour joindre un étudiant en électronique et systèmes embarqués.">
+<meta name="title-fr" content="Contact — Dionísio Hebo"><meta name="title-en" content="Contact — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar">
-            <a class="brand" href="index.html"><strong>Dionísio Hebo</strong><span>Électronique & Systèmes Embarqués</span></a>
-            <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-            <div class="nav-links" data-nav>
-                <a href="index.html">Accueil</a>
-                <a href="about-me.html">Profil</a>
-                <a href="portfolio.html">Compétences GEII</a>
-                <a href="projets-personnels.html">Projets personnels</a>
-                <a href="angola.html">Angola</a>
-                <a class="active" href="contact.html">Contact</a>
-            </div>
-            <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-        </nav>
-    </header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html"><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html" aria-current=page><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-    <main class="section">
-        <div class="container surface page-hero">
-            <span class="eyebrow">Collaboration</span>
-            <h1 style="margin-top:16px;">Travaillons ensemble</h1>
-            <p class="muted" style="margin-top:18px; max-width:75ch;">
-                Que ce soit pour un stage, un projet collaboratif ou une question technique sur mes réalisations en systèmes embarqués, n'hésitez pas à me contacter via le formulaire ou mes réseaux professionnels.
-            </p>
-        </div>
-
-        <div class="container contact-grid">
-            <div class="card info-card">
-                <span class="eyebrow">Coordonnées</span>
-                <h2>Canaux directs</h2>
-                
-                <a href="mailto:dionisiohebo7@gmail.com" class="contact-method">
-                    <span class="method-icon">✉</span>
-                    <div>
-                        <strong>Email</strong><br>
-                        <span class="muted">dionisiohebo7@gmail.com</span>
-                    </div>
-                </a>
-
-                <a href="https://www.linkedin.com/in/dionisio-hebo" target="_blank" class="contact-method">
-                    <span class="method-icon">in</span>
-                    <div>
-                        <strong>LinkedIn</strong><br>
-                        <span class="muted">Dionísio Hebo</span>
-                    </div>
-                </a>
-
-                <a href="https://github.com/armdionisio" target="_blank" class="contact-method">
-                    <span class="method-icon"> GitHub</span>
-                    <div>
-                        <strong>GitHub</strong><br>
-                        <span class="muted">armdionisio</span>
-                    </div>
-                </a>
-
-                <div class="contact-method">
-                    <span class="method-icon">📍</span>
-                    <div>
-                        <strong>Localisation</strong><br>
-                        <span class="muted">Bordeaux, France / Luanda, Angola</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card info-card">
-                <span class="eyebrow">Message</span>
-                <h2>Envoyez un message rapide</h2>
-                <form class="contact-form" action="https://formsubmit.co/dionisiohebo7@gmail.com" method="POST">
-                    <input type="text" name="name" placeholder="Votre nom complet" required>
-                    <input type="email" name="email" placeholder="Votre e-mail" required>
-                    <input type="text" name="_subject" placeholder="Sujet du message">
-                    <textarea name="message" placeholder="Détails de votre demande..." required></textarea>
-                    
-                    <input type="hidden" name="_captcha" value="false">
-                    
-                    <input type="hidden" name="_next" value="https://armdionisio.github.io/merci.html">
-                    
-                    <button type="submit" class="button">Envoyer le message</button>
-                </form>
-            </div>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-    </footer>
-
-    <script src="app.js"></script>
+<style>.form{display:grid;gap:14px}.form label{font-weight:600;display:grid;gap:6px}
+.form input,.form textarea{font:16px "Barlow",sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);min-height:44px}
+.form input:focus,.form textarea:focus{outline:3px solid var(--blue);outline-offset:1px}</style>
+<section class="band"><div class="wrap split">
+<div><div class="kicker">Contact</div><h1><span class="fr">Travaillons ensemble</span><span class="en">Let's work together</span></h1>
+<p><span class="fr">Stage, alternance, projet collaboratif ou question technique sur mes réalisations en systèmes embarqués : écrivez-moi.</span><span class="en">Internship, work-study, collaboration or a technical question about my embedded systems work: get in touch.</span></p>
+<div class="proof"><b>Email</b><p>dionisiohebo7@gmail.com</p></div>
+<div class="proof"><b>LinkedIn</b><p><a href="https://www.linkedin.com/in/dionisio-hebo">linkedin.com/in/dionisio-hebo</a></p></div>
+<div class="proof"><b>GitHub</b><p><a href="https://github.com/armdionisio">github.com/armdionisio</a></p></div>
+<div class="proof"><b><span class="fr">Localisation</span><span class="en">Location</span></b><p>Bordeaux, France · Luanda, Angola</p></div></div>
+<form class="form" action="https://formsubmit.co/dionisiohebo7@gmail.com" method="POST">
+<h2><span class="fr">Message rapide</span><span class="en">Quick message</span></h2>
+<input type="hidden" name="_subject" value="Message depuis le portfolio"><input type="hidden" name="_next" value="https://armdionisio.github.io/Portfolio/merci.html"><input type="text" name="_honey" style="display:none">
+<label><span class="fr">Nom</span><span class="en">Name</span><input name="name" required autocomplete="name"></label>
+<label>Email<input type="email" name="email" required autocomplete="email"></label>
+<label>Message<textarea name="message" rows="6" required></textarea></label>
+<button class="btn" type="submit"><span class="fr">Envoyer le message</span><span class="en">Send message</span></button>
+<p class="note"><span class="fr">Le formulaire passe par FormSubmit et arrive dans ma boîte mail.</span><span class="en">The form goes through FormSubmit and lands in my inbox.</span></p>
+</form></div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

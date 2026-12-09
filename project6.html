@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar passif GRAVES — Dionísio Hebo</title>
+<meta name="claude:search" content="Page projet du portfolio GEII : Radar passif GRAVES. Réception des échos du radar GRAVES à 143,05 MHz avec deux USRP et un KrakenSDR, et estimation de l&#x27;angle d&#x27;arrivée. Photos, figures des dossiers techniques et compétences du référentiel validées.">
+<meta name="title-fr" content="Radar passif GRAVES — Dionísio Hebo"><meta name="title-en" content="GRAVES passive radar — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html" aria-current=page><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
+
+<section class="band"><div class="wrap">
+<a class="back" href="projets.html">← <span class="fr">Tous les projets</span><span class="en">All projects</span></a>
+<div class="phero"><div>
+<div class="kicker">Projet tutoré BUT3</div>
+<h1><span class="fr">Radar passif GRAVES</span><span class="en">GRAVES passive radar</span></h1>
+<p><span class="fr">Projet tutoré : une architecture de réception passive à plusieurs radios logicielles pour capter les échos du radar spatial GRAVES et estimer leur angle d'arrivée par la différence de phase entre antennes.</span><span class="en">Tutored project: a passive receiver architecture with several software-defined radios to capture echoes from the GRAVES space radar and estimate their angle of arrival from the phase difference between antennas.</span></p>
+<ul class="tags"><li>USRP-2900</li><li>KrakenSDR</li><li>GNU Radio</li><li>Python</li><li>SDR</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><a class="chip c-concevoir" href="competences.html#concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></a> <a class="chip c-implanter" href="competences.html#implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></a></div>
+<div class="btns"></div>
+</div><img src="assets/img/graves-azimuts.png" alt="Radar passif GRAVES"></div>
+<div class="facts"><div><b>143,05 MHz</b><span><span class="fr">fréquence GRAVES</span><span class="en">GRAVES frequency</span></span></div><div><b>2 × USRP</b><span><span class="fr">+ KrakenSDR</span><span class="en">+ KrakenSDR</span></span></div><div><b>ΔR = d·sin θ</b><span><span class="fr">angle d'arrivée</span><span class="en">angle of arrival</span></span></div><div><b><span class="fr">En cours</span><span class="en">Ongoing</span></b><span><span class="fr">projet tutoré BUT3</span><span class="en">year-3 tutored project</span></span></div></div>
+</div></section>
+<nav class="toc" aria-label="Sections"><a href="#contexte"><span class="fr">Contexte</span><span class="en">Context</span></a><a href="#materiel"><span class="fr">Matériel</span><span class="en">Hardware</span></a><a href="#resultats"><span class="fr">Résultats</span><span class="en">Results</span></a><a href="#ac"><span class="fr">Compétences validées</span><span class="en">Skills demonstrated</span></a></nav>
+<section class="band" id="contexte"><div class="wrap"><div class="kicker"><span class="fr">Contexte</span><span class="en">Context</span></div><h2><span class="fr">Écouter un radar avec des radios logicielles</span><span class="en">Listening to a radar with software-defined radios</span></h2>
+<div class="split"><div><p><span class="fr">GRAVES est un radar de surveillance spatiale qui émet en continu vers 143,05 MHz. Les objets qui traversent son faisceau (satellites, météores) renvoient des échos très faibles. Le projet tutoré consiste à recevoir ces échos passivement et à estimer leur direction d'arrivée.</span><span class="en">GRAVES is a space surveillance radar that transmits continuously around 143.05 MHz. Objects crossing its beam (satellites, meteors) send back very weak echoes. This tutored project receives those echoes passively and estimates their direction of arrival.</span></p>
+<h3><span class="fr">Exigences du cahier des charges</span><span class="en">Specification requirements</span></h3>
+<ul class="clean"><li><span class="fr">Acquisition synchrone des échantillons I/Q de deux récepteurs en Python.</span><span class="en">Synchronous acquisition of I/Q samples from two receivers in Python.</span></li>
+<li><span class="fr">Différence de phase entre voies par FFT et corrélation complexe.</span><span class="en">Phase difference between channels by FFT and complex correlation.</span></li>
+<li><span class="fr">Calcul du retard puis de l'angle d'arrivée de l'écho.</span><span class="en">Delay calculation, then the echo's angle of arrival.</span></li>
+<li><span class="fr">Oscilloscope virtuel affichant le signal additionné des deux voies réalignées.</span><span class="en">Virtual oscilloscope showing the summed signal of both re-aligned channels.</span></li></ul>
+<p class="note"><span class="fr">Binôme : Louison Prévost-Bonnefille et moi-même. Cahier des charges co-rédigé.</span><span class="en">Pair: Louison Prévost-Bonnefille and me. Specification co-written.</span></p></div>
+<figure class="fig-card"><img src="assets/img/graves-aoa.png" alt="Géométrie de l&#x27;angle d&#x27;arrivée : différence de marche ΔR = d·sin θ entre deux antennes." loading="lazy"><figcaption><span class="fr">Géométrie de l'angle d'arrivée : différence de marche ΔR = d·sin θ entre deux antennes.</span><span class="en">Angle-of-arrival geometry: path difference ΔR = d·sin θ between two antennas.</span></figcaption></figure></div></div></section><section class="band alt" id="materiel"><div class="wrap"><div class="kicker"><span class="fr">Matériel</span><span class="en">Hardware</span></div><h2><span class="fr">Deux chaînes de réception</span><span class="en">Two receiver chains</span></h2>
+<div class="split"><div>
+<div class="proof"><b><span class="fr">Deux USRP-2900 + Python</span><span class="en">Two USRP-2900 + Python</span></b><p><span class="fr">Deux radios logicielles NI USRP-2900, chacune avec son antenne, pilotées depuis Python et GNU Radio. Première étape : vérifier que les deux voies reçoivent le même spectre.</span><span class="en">Two NI USRP-2900 software-defined radios, each with its own antenna, driven from Python and GNU Radio. First step: check both channels receive the same spectrum.</span></p></div>
+<div class="proof"><b><span class="fr">KrakenSDR (5 voies cohérentes)</span><span class="en">KrakenSDR (5 coherent channels)</span></b><p><span class="fr">Récepteur à cinq voies cohérentes, utilisé sous GNU Radio et avec le logiciel officiel de goniométrie. Installation et mise en service sous Linux : environnement Python dédié, scripts de démarrage et d'arrêt, et essais d'angle d'arrivée avec un émetteur de test.</span><span class="en">Five-channel coherent receiver, used in GNU Radio and with the official direction-finding software. Installed and commissioned on Linux: dedicated Python environment, start and stop scripts, and angle-of-arrival tests with a test transmitter.</span></p></div></div>
+<figure class="fig-card"><img src="assets/img/graves-spectre.png" alt="Spectre moyenné reçu par les deux USRP-2900." loading="lazy"><figcaption><span class="fr">Spectre moyenné reçu par les deux USRP-2900.</span><span class="en">Averaged spectrum received by the two USRP-2900s.</span></figcaption></figure></div></div></section><section class="band" id="resultats"><div class="wrap"><div class="kicker"><span class="fr">Résultats</span><span class="en">Results</span></div><h2><span class="fr">Premier essai : la direction des échos</span><span class="en">First test: echo direction</span></h2>
+<figure class="fig-card"><img src="assets/img/graves-azimuts.png" alt="Essai 1 : histogramme des azimuts des échos (zone éclairée par GRAVES en orange) et phase B − A mesurée au cours du temps." loading="lazy"><figcaption><span class="fr">Essai 1 : histogramme des azimuts des échos (zone éclairée par GRAVES en orange) et phase B − A mesurée au cours du temps.</span><span class="en">Test 1: histogram of echo azimuths (area lit by GRAVES in orange) and measured B − A phase over time.</span></figcaption></figure>
+<p style="margin-top:16px"><span class="fr">Sur ce premier essai d'environ 27 minutes, les azimuts estimés des échos se concentrent dans la zone éclairée par le radar GRAVES. Le projet se poursuit avec les cinq antennes du KrakenSDR à la fréquence de GRAVES.</span><span class="en">In this first test of about 27 minutes, the estimated echo azimuths cluster inside the area lit by the GRAVES radar. The project continues with the KrakenSDR's five antennas at the GRAVES frequency.</span></p></div></section>
+<section class="band alt" id="ac"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel BUT GEII</span><span class="en">BUT GEII framework</span></div>
+<h2><span class="fr">Apprentissages critiques démontrés</span><span class="en">Critical learning outcomes demonstrated</span></h2>
+<p class="muted"><span class="fr">Chaque ligne renvoie à un apprentissage critique du référentiel de compétences, prouvé par ce projet.</span><span class="en">Each line points to a learning outcome of the skills framework, evidenced by this project.</span></p>
+<div class="grid g2"><div class="proof c-concevoir" style="--c:#e3262d"><b>AC31.01</b> · <span class="fr">Contribuer à la rédaction d'un cahier des charges</span><span class="en">Contribute to writing a specification</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC34.01ESE</b> · <span class="fr">Produire une procédure d'installation et de mise en service d'un système</span><span class="en">Produce an installation and commissioning procedure</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC34.02ESE</b> · <span class="fr">Exécuter la mise en service d'un système en respectant la procédure</span><span class="en">Commission a system following the procedure</span></div></div>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Voir la matrice complète</span><span class="en">See the full matrix</span></a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

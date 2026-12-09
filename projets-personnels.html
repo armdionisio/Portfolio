@@ -1,129 +1,57 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Deux projets personnels de Dionísio Hebo réalisés en dehors du cadre scolaire.">
-  <title>Projets Personnels | Dionísio Hebo</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css">
-  <style>
-    .section-spacing { margin-top: 26px; }
-    .card-padding { padding: 28px; }
-    .details-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 18px;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projets personnels — Dionísio Hebo</title>
+<meta name="claude:search" content="Projets personnels d&#x27;un étudiant GEII : station météo connectée sur ESP32 avec tableau de bord ThingSpeak, et assistant vocal en Python sous Linux. Photos, liens vers la démo et le tableau de bord.">
+<meta name="title-fr" content="Projets personnels — Dionísio Hebo"><meta name="title-en" content="Side projects — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html"><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html" aria-current=page><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a class="brand" href="index.html">
-      <strong>Dionísio Hebo</strong>
-      <span>Électronique & Systèmes Embarqués</span>
-    </a>
-    <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-    <div class="nav-links" data-nav>
-      <a href="index.html">Accueil</a>
-      <a href="about-me.html">Profil</a>
-      <a href="portfolio.html">Compétences GEII</a>
-      <a class="active" href="projets-personnels.html">Projets personnels</a>
-      <a href="angola.html">Angola</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-  </nav>
-</header>
-
-<main class="section">
-  <div class="container">
-    <article class="surface page-hero card-padding">
-      <span class="eyebrow">Initiatives hors école</span>
-      <h1 class="mt-14">Mes projets personnels</h1>
-      <p class="muted" style="margin-top: 16px; max-width: 74ch; line-height: 1.6;">
-        En dehors des projets académiques, je développe des réalisations personnelles pour progresser sur des cas réels, tester de nouvelles idées
-        et améliorer ma méthode de conception. Ces projets me permettent de pratiquer en autonomie l'intégration matériel/logiciel.
-      </p>
-      <div class="chip-row" style="margin-top: 18px;">
-        <span class="chip">Autonomie</span>
-        <span class="chip">Prototypage rapide</span>
-        <span class="chip">Amélioration continue</span>
-      </div>
-    </article>
-
-    <section class="section-spacing">
-      <article class="surface card-padding">
-        <span class="eyebrow">Projet personnel 01</span>
-        <h2 class="mt-14">Station météo connectée pour la maison</h2>
-        <p class="muted" style="margin-top: 14px; line-height: 1.65;">
-          J'ai travaillé sur la programmation d'une station météo basée sur microcontrôleur ESP32 afin de suivre en temps réel la température, l'humidité et la qualité de l'air.
-          Le système envoie les données vers une interface web cloud pour visualiser les tendances quotidiennes et recevoir des alertes simples.
-        </p>
-        <div class="details-grid">
-          <div class="surface card-padding">
-            <h3>Objectif</h3>
-            <p class="muted mt-14">Rendre les mesures environnementales accessibles de manière claire pour améliorer le confort intérieur.</p>
-          </div>
-          <div class="surface card-padding">
-            <h3>Compétences mobilisées</h3>
-            <p class="muted mt-14">Capteurs analogiques/numériques, traitement de données, communication Wi-Fi et visualisation web.</p>
-          </div>
-          <div class="surface card-padding">
-            <h3>Résultat</h3>
-            <p class="muted mt-14">Prototype stable, mesures continues et historique exploitable.</p>
-          </div>
-        </div>
-        
-      <div class="button-row" style="margin-top:20px;">
-        <a class="button" href="https://armdionisio.github.io/meteo_impoz/" target="_blank" rel="noopener">Lien vers le site (station actuellement offline)</a>
-      </div>
-        <img src="assets/projects/web-site.png" alt="Prévisualisation du site" class="section-image">
-      </article>
-    </section>
-
-    <section class="section-spacing">
-      <article class="surface card-padding">
-        <span class="eyebrow">Projet personnel 02</span>
-        <h2 class="mt-14">Système de reconnaissance audio pour assistant vocal sur Linux</h2>
-        <p class="muted" style="margin-top: 14px; line-height: 1.65;">
-          Ce projet consiste à développer un assistant vocal capable de reconnaître des commandes vocales sur un système Linux.
-        </p>
-        <div class="details-grid">
-          <div class="surface card-padding">
-            <h3>Objectif</h3>
-            <p class="muted mt-14">Je me suis lancé sur ce projet sans aucun objectif précis.</p>
-          </div>
-          <div class="surface card-padding">
-            <h3>Compétences mobilisées</h3>
-            <p class="muted mt-14">Pour ce projet j'ai utilisé mes compétences en programmation Python et l'exploitation de bibliothèques de traitement d'audio.</p>
-          </div>
-          <div class="surface card-padding">
-            <h3>Résultat</h3>
-            <p class="muted mt-14">Assistant vocal fonctionnel, capable de reconnaître des commandes vocales et de répondre aux requêtes simples de l'utilisateur.</p>
-          </div>
-          <div class="surface card-padding">
-            <h3>Plans futurs</h3>
-            <p class="muted mt-14">Pour l'instant, il est limité à des commandes prédéfinies, mais je prévois d'ajouter des fonctionnalités plus avancées à l'avenir. Je pense aussi à faire une interface utilisateur plus conviviale pour faciliter l'interaction avec l'assistant vocal.</p>
-          </div>
-        </div>
-        <div class="button-row" style="margin-top:20px;">
-          <a class="button" href="https://drive.google.com/drive/u/0/folders/1QDtZnu5KL_U50LXA5Ou46wcA8baq5BZ-" target="_blank" rel="noopener">Lien vers une vidéo de démonstration</a>
-        </div>
-      </article>
-    </section>
-  </div>
+<section class="band"><div class="wrap">
+<div class="kicker"><span class="fr">Initiatives hors école</span><span class="en">Outside school</span></div>
+<h1><span class="fr">Projets personnels</span><span class="en">Side projects</span></h1>
+<p><span class="fr">En dehors des projets académiques, je développe des réalisations personnelles pour progresser sur des cas réels, tester de nouvelles idées et pratiquer en autonomie l'intégration matériel/logiciel.</span><span class="en">Beyond academic projects, I build my own things to learn on real cases, try new ideas and practise hardware/software integration on my own.</span></p>
+<ul class="tags"><li><span class="fr">Autonomie</span><span class="en">Autonomy</span></li><li><span class="fr">Prototypage rapide</span><span class="en">Rapid prototyping</span></li><li><span class="fr">Amélioration continue</span><span class="en">Continuous improvement</span></li></ul>
+</div></section>
+<section class="band alt" id="meteo"><div class="wrap split">
+<div><div class="kicker"><span class="fr">Projet personnel 1</span><span class="en">Side project 1</span></div><h2><span class="fr">Station météo connectée</span><span class="en">Connected weather station</span></h2>
+<p><span class="fr">Station basée sur un microcontrôleur <b>ESP32</b> qui publie ses mesures sur un canal ThingSpeak : température, humidité, pression, luminosité (LDR), pluie, climat, vent et qualité de l'air. Une page web lit le canal et trace les deux dernières heures avec Chart.js.</span><span class="en">Station built on an <b>ESP32</b> microcontroller that publishes to a ThingSpeak channel: temperature, humidity, pressure, light (LDR), rain, climate, wind and air quality. A web page reads the channel and plots the last two hours with Chart.js.</span></p>
+<ul class="clean"><li><span class="fr"><b>Compétences</b> : capteurs analogiques et numériques, Wi-Fi, traitement de données, visualisation web.</span><span class="en"><b>Skills</b>: analog and digital sensors, Wi-Fi, data processing, web visualisation.</span></li>
+<li><span class="fr"><b>Résultat</b> : prototype stable, mesures continues et historique exploitable.</span><span class="en"><b>Result</b>: stable prototype, continuous readings and a usable history.</span></li></ul>
+<div class="btns"><a class="btn" href="https://armdionisio.github.io/meteo_impoz/"><span class="fr">Voir le tableau de bord</span><span class="en">See the dashboard</span> ↗</a></div>
+<p class="note"><span class="fr">La station peut être hors ligne : le tableau de bord affiche alors les dernières mesures reçues.</span><span class="en">The station may be offline: the dashboard then shows the last readings received.</span></p></div>
+<figure class="fig-card"><img src="assets/img/meteo-site.png" alt="Tableau de bord web de la station météo." loading="lazy"><figcaption><span class="fr">Tableau de bord web de la station météo.</span><span class="en">Weather station web dashboard.</span></figcaption></figure>
+</div></section>
+<section class="band" id="assistant"><div class="wrap split">
+<div><div class="kicker"><span class="fr">Projet personnel 2</span><span class="en">Side project 2</span></div><h2><span class="fr">Assistant vocal sous Linux</span><span class="en">Voice assistant on Linux</span></h2>
+<p><span class="fr">Un assistant capable de reconnaître des commandes vocales et de répondre à des requêtes simples sur mon poste Linux, développé en Python avec des bibliothèques de traitement audio.</span><span class="en">An assistant that recognises voice commands and answers simple requests on my Linux machine, written in Python with audio-processing libraries.</span></p>
+<ul class="clean"><li><span class="fr"><b>Résultat</b> : assistant fonctionnel sur des commandes prédéfinies.</span><span class="en"><b>Result</b>: working assistant on predefined commands.</span></li>
+<li><span class="fr"><b>Suite</b> : fonctions plus avancées et interface plus conviviale.</span><span class="en"><b>Next</b>: more advanced features and a friendlier interface.</span></li></ul>
+<div class="btns"><a class="btn" href="https://drive.google.com/drive/u/0/folders/1QDtZnu5KL_U50LXA5Ou46wcA8baq5BZ-"><span class="fr">Vidéo de démonstration</span><span class="en">Demo video</span> ↗</a></div></div>
+<div class="proof" style="align-self:center"><b><span class="fr">Pistes en cours</span><span class="en">Work in progress</span></b><p><span class="fr">Radio logicielle (KrakenSDR, USRP, GNU Radio) en dehors du projet tutoré : scripts de démarrage, essais de goniométrie avec un émetteur de test.</span><span class="en">Software-defined radio (KrakenSDR, USRP, GNU Radio) beyond the tutored project: start-up scripts, direction-finding tests with a test transmitter.</span></p></div>
+</div></section>
 </main>
-
-<footer class="footer">
-  <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-</footer>
-
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

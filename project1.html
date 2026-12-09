@@ -1,218 +1,75 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Analyse technique complète du projet Robot Mini-Sumo : conception, CAO et validation.">
-  <title>Projet Robot Mini-Sumo | Dionísio Hebo</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css">
-  <style>
-    /* Melhorias para o layout de detalhes */
-    .detail-layout { display: flex; gap: 30px; align-items: flex-start; }
-    
-    .side-list {
-      position: sticky;
-      top: 100px; /* Mantém o menu visível ao rolar */
-      width: 250px;
-      min-width: 250px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding: 20px;
-    }
-    
-    .side-list a {
-      text-decoration: none;
-      color: var(--text-muted);
-      font-weight: 500;
-      font-size: 0.9rem;
-      transition: color 0.3s;
-    }
-    
-    .side-list a:hover { color: var(--primary-color); }
-    
-    .detail-stack { flex-grow: 1; display: flex; flex-direction: column; gap: 24px; width: 100%; min-width: 0; }
-    
-    .detail-section { padding: 30px; }
-    
-    .tech-list { 
-      list-style: none; 
-      margin-top: 16px;
-      padding: 0;
-    }
-    
-    .tech-list li {
-      margin-bottom: 12px;
-      padding-left: 20px;
-      position: relative;
-    }
-    
-    .tech-list li::before {
-      content: "→";
-      position: absolute;
-      left: 0;
-      color: var(--primary-color);
-    }
-
-    /* Ajuste para a imagem principal do topo */
-    .project-visual {
-      width: 100%;
-      height: auto;
-      max-height: 450px;
-      object-fit: contain;
-      background-color: #fcfcfc;
-      display: block;
-      margin-top: 20px;
-    }
-
-    /* Style ajustado para os diagramas e imagens das seções */
-    .section-image {
-      width: 100%;
-      height: auto;
-      max-height: 400px;
-      object-fit: contain;
-      border-radius: 8px;
-      margin-top: 24px;
-      background-color: #fafafa;
-      border: 1px solid #eaeaea;
-      display: block;
-    }
-
-    @media (max-width: 768px) {
-      .detail-layout { flex-direction: column; }
-      .side-list { position: static; width: 100%; min-width: 100%; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot mini-sumo autonome — Dionísio Hebo</title>
+<meta name="claude:search" content="Page projet du portfolio GEII : Robot mini-sumo autonome. Robot autonome piloté par ATmega328P : détection d&#x27;adversaire, de ligne et départ par trame IR. Photos, figures des dossiers techniques et compétences du référentiel validées.">
+<meta name="title-fr" content="Robot mini-sumo autonome — Dionísio Hebo"><meta name="title-en" content="Autonomous mini-sumo robot — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html" aria-current=page><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a class="brand" href="index.html"><strong>Dionísio Hebo</strong><span>Électronique & Systèmes Embarqués</span></a>
-    <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-    <div class="nav-links" data-nav>
-      <a href="index.html">Accueil</a>
-      <a href="about-me.html">Profil</a>
-      <a href="portfolio.html">Compétences GEII</a>
-      <a href="projets-personnels.html">Projets personnels</a>
-      <a href="angola.html">Angola</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-  </nav>
-</header>
-
-<main class="section">
-  <div class="container">
-    <a href="portfolio.html" style="text-decoration: none; font-weight: 600; font-size: 0.9rem; color: #666;">← Retour aux Compétences GEII</a>
-    
-    <div class="surface page-hero" style="margin-top: 20px; padding: 40px;">
-      <span class="eyebrow">SAÉ - Systèmes Embarqués</span>
-      <h1 style="margin-top:16px;">Robot Mini-Sumo Autonome</h1>
-      <p class="muted" style="margin-top:16px; max-width:72ch; line-height:1.6;">
-        Conception d'un système mécatronique complet répondant à des contraintes de détection infrarouge, de gestion d'énergie et de propulsion bidirectionnelle, piloté par un microcontrôleur <strong>ATmega328P</strong>.
-      </p>
-      <div class="button-row" style="margin-top:20px;">
-        <a class="button" href="assets/docs/RMS-CDC v4.1.pdf" target="_blank" rel="noopener">Cahier des Charges (CDC)</a>  
-      </div>
-    </div>
-    <img src="assets/projects/sumo.png" alt="Vue d'ensemble du Robot Sumo" class="project-visual card">
-
-    <div class="detail-layout" style="margin-top:30px;">
-      <aside class="surface side-list card">
-        <h4 style="margin-bottom: 15px; font-size: 0.8rem; text-transform: uppercase; color: #999;">Navigation</h4>
-        <a href="#vue-ensemble">Synthèse du projet</a>
-        <a href="#analyse">Analyse fonctionnelle</a>
-        <a href="#solutions">Choix techniques</a>
-        
-        <a href="#fabrication">Fabrication</a>
-        <a href="#verification">Vérification</a>
-      </aside>
-
-      <div class="detail-stack">
-        
-        <section class="detail-section surface" id="vue-ensemble">
-          <span class="eyebrow">Introduction</span>
-          <h2 style="margin-top:14px;">Synthèse du projet</h2>
-          <p class="muted" style="margin-top:16px;">
-            Le projet est structuré autour du cycle en V. Le robot doit être capable de détecter un adversaire, d'identifier les limites du ring (ligne blanche) et d'exécuter des stratégies d'attaque/défense de manière totalement autonome après un signal de départ IR.
-          </p>
-        </section>
-
-        <section class="detail-section surface" id="analyse">
-          <span class="eyebrow">Exigences</span>
-          <h2 style="margin-top:14px;">Fonctions principales</h2>
-          <ul class="tech-list">
-            <li><strong>Détection Adversaire :</strong> Acquisition via capteurs de distance avec filtrage des perturbations.</li>
-            <li><strong>Reconnaissance de Ligne :</strong> Distinction noir/blanc pour le maintien sur le Dohyo.</li>
-            <li><strong>Séquençage de Départ :</strong> Réception de trames infrarouges.</li>
-            <li><strong>Traitement :</strong> Algorithme d'évitement et de charge sur ATmega328P.</li>
-          </ul>
-          <img src="assets/projects/sumo-synthese.png" alt="Schéma d'analyse fonctionnelle" class="section-image">          
-        </section>
-
-        <section class="detail-section surface" id="solutions">
-          <span class="eyebrow">Solutions retenues</span>
-          <h2 style="margin-top:14px;">Solution technique pour répondre à une fonction</h2>
-          <p class="muted">Chaque choix a été validé par simulation ou calcul :</p>
-          <ul class="tech-list">
-            <li><strong>Détection de ligne :</strong> Pour répondre à l'exigence luminosité de notre cahier de charges, nous avons choisi le capteur utilisé 4 capteurs CNY70. Chacun de ces modules est équipé d'une diode infrarouge émettrice et d'un recepteur phototransistor. Par simulation, nous avons déterminé que ce capteur était adapté à notre application vu qu'il genere des resultats entre 0 et 1023 mais qu'on peut les transformer entre vrai et faux en choisissant un seuil approprié.</li>
-          </ul>
-          <img src="assets/projects/cny70.jpg" alt="Composants électroniques choisis" class="section-image">
-          <div class="project-footer">
-          <a class="button" href="assets/docs/B1_DDC_EQ12_V1.docx.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDC</a>
-        </div>
-        </section>
-
-        <section class="detail-section surface" id="fabrication">
-          <span class="eyebrow">Fabrication</span>
-          <h2 style="margin-top:14px;">Dossier de Fabrication (DDF)</h2>
-          <p class="muted" style="margin-top:16px;">
-            La phase de réalisation inclut le routage complet de la carte électronique. Les livrables comprennent :
-          </p>
-          <ul class="tech-list">
-            <li>Schématique propre avec labels fonctionnels.</li>
-            <li>Typon à l'échelle 1:1 pour gravure.</li>
-            <li>Plan d'implantation des composants et perçage.</li>
-            <li>Nomenclature complète (BOM) pour l'approvisionnement.</li>
-          </ul>
-          <p class="muted" style="margin-top:16px;">
-            Image du schéma d'implantation des composants
-          </p>
-          <img src="assets/projects/sumo-fabrication.png" alt="Routage et conception du PCB" class="section-image">
-          <div class="project-footer">
-          <a class="button" href="assets/docs/B1_DDF_EQ12_V1.docx.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDF</a>
-        </div>
-        </section>
-
-        <section class="detail-section surface" id="verification">
-          <span class="eyebrow">Vérification</span>
-          <h2 style="margin-top:14px;">Dérisquage </h2>
-          <p class="muted" style="margin-top:16px;">
-            Pour garantir la réussite, des simulations ont été effectuées pour montrer le bon fonctionnement de chaque composant et de l'architecture globale :
-          </p>
-          <div style="margin-top: 20px;">
-            <a href="https://drive.google.com/drive/u/0/folders/1zvShyXUbQo1hT0nyXGh__zEEIacyu7xr" 
-               target="_blank" 
-               class="btn-portfolio" 
-               style="display: inline-block; padding: 12px 24px; background-color: #007bff; color: white; text-decoration: none; border-radius: 6px; font-weight: bold;">
-               📁 Regarder quelques vidéos de la vérification
-            </a>
-          </div>
-        </section>
-
-      </div>
-    </div>
-  </div>
+<section class="band"><div class="wrap">
+<a class="back" href="projets.html">← <span class="fr">Tous les projets</span><span class="en">All projects</span></a>
+<div class="phero"><div>
+<div class="kicker">SAÉ</div>
+<h1><span class="fr">Robot mini-sumo autonome</span><span class="en">Autonomous mini-sumo robot</span></h1>
+<p><span class="fr">Conception complète d'un système mécatronique : détection infrarouge, gestion de l'énergie et propulsion bidirectionnelle, pilotée par un microcontrôleur ATmega328P.</span><span class="en">Complete design of a mechatronic system: infrared detection, power management and bidirectional drive, controlled by an ATmega328P microcontroller.</span></p>
+<ul class="tags"><li>ATmega328P</li><li>Pont en H</li><li>CNY70</li><li>Proteus</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><a class="chip c-concevoir" href="competences.html#concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></a> <a class="chip c-verifier" href="competences.html#verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></a> <a class="chip c-maintenir" href="competences.html#maintenir"><i></i><span class="fr">Maintenir</span><span class="en">Maintain</span></a></div>
+<div class="btns"><a class="btn" href="assets/docs/Sumo_CDC.pdf"><span class="fr">Cahier des charges</span><span class="en">Specification</span> ↗</a><a class="btn ghost" href="assets/docs/Sumo_DDC.pdf"><span class="fr">DDC</span><span class="en">Design file</span> ↗</a><a class="btn ghost" href="assets/docs/Sumo_DDF.pdf"><span class="fr">DDF</span><span class="en">Manufacturing file</span> ↗</a></div>
+</div><img src="assets/img/sumo.jpg" alt="Robot mini-sumo autonome"></div>
+<div class="facts"><div><b>ATmega328P</b><span><span class="fr">microcontrôleur</span><span class="en">microcontroller</span></span></div><div><b>4 × CNY70</b><span><span class="fr">capteurs de ligne</span><span class="en">line sensors</span></span></div><div><b>4</b><span><span class="fr">blocs fonctionnels</span><span class="en">functional blocks</span></span></div><div><b><span class="fr">Équipe</span><span class="en">Team</span></b><span><span class="fr">projet SAÉ</span><span class="en">SAÉ project</span></span></div></div>
+</div></section>
+<nav class="toc" aria-label="Sections"><a href="#synthese"><span class="fr">Synthèse</span><span class="en">Overview</span></a><a href="#choix"><span class="fr">Choix techniques</span><span class="en">Choices</span></a><a href="#fabrication"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></a><a href="#verification"><span class="fr">Vérification</span><span class="en">Verification</span></a><a href="#ac"><span class="fr">Compétences validées</span><span class="en">Skills demonstrated</span></a></nav>
+<section class="band" id="synthese"><div class="wrap"><div class="kicker"><span class="fr">Synthèse</span><span class="en">Overview</span></div><h2><span class="fr">Un robot autonome conçu en cycle en V</span><span class="en">An autonomous robot designed with the V-model</span></h2>
+<div class="split"><div>
+<p><span class="fr">Le robot doit détecter un adversaire, reconnaître les limites du ring (ligne blanche du dohyo) et exécuter des stratégies d'attaque et de défense en totale autonomie, après un signal de départ infrarouge.</span><span class="en">The robot must detect an opponent, recognise the ring boundary (the dohyo's white line) and run attack and defence strategies fully autonomously after an infrared start signal.</span></p>
+<ul class="clean">
+<li><span class="fr"><b>Détection adversaire</b> : capteurs de distance avec filtrage des perturbations.</span><span class="en"><b>Opponent detection</b>: distance sensors with noise filtering.</span></li>
+<li><span class="fr"><b>Reconnaissance de ligne</b> : distinction noir/blanc pour rester sur le dohyo.</span><span class="en"><b>Line recognition</b>: black/white detection to stay on the dohyo.</span></li>
+<li><span class="fr"><b>Séquençage de départ</b> : réception de trames infrarouges.</span><span class="en"><b>Start sequence</b>: reception of infrared frames.</span></li>
+<li><span class="fr"><b>Traitement</b> : algorithme d'évitement et de charge sur ATmega328P.</span><span class="en"><b>Processing</b>: avoid-and-charge algorithm on the ATmega328P.</span></li></ul></div>
+<figure class="fig-card"><img src="assets/img/sumo-synthese.png" alt="Synthèse du projet : architecture en 4 blocs (acquisition, traitement, action, énergie)." loading="lazy"><figcaption><span class="fr">Synthèse du projet : architecture en 4 blocs (acquisition, traitement, action, énergie).</span><span class="en">Project overview: four-block architecture (acquisition, processing, action, power).</span></figcaption></figure></div></div></section><section class="band alt" id="choix"><div class="wrap"><div class="kicker"><span class="fr">Choix techniques</span><span class="en">Technical choices</span></div><h2><span class="fr">Chaque solution validée par calcul ou simulation</span><span class="en">Each solution validated by calculation or simulation</span></h2>
+<div class="split"><div>
+<p><span class="fr">Pour répondre à l'exigence de luminosité du cahier des charges, nous avons choisi quatre capteurs <b>CNY70</b>, chacun équipé d'une diode infrarouge émettrice et d'un phototransistor récepteur. La simulation a montré que le capteur donne une valeur entre 0 et 1023 sur le CAN, transformée en vrai/faux par un seuil adapté.</span><span class="en">To meet the brightness requirement of the specification, we chose four <b>CNY70</b> sensors, each with an infrared emitting diode and a phototransistor receiver. Simulation showed the sensor gives a value between 0 and 1023 on the ADC, turned into true/false with a suitable threshold.</span></p>
+<p><span class="fr">Pont en H pour la puissance des moteurs, régulateur LDO pour la logique : chaque choix est justifié dans le dossier de conception.</span><span class="en">H-bridge for motor power, LDO regulator for the logic: each choice is justified in the design file.</span></p>
+<div class="btns"><a class="btn ghost" href="assets/docs/Sumo_DDC.pdf"><span class="fr">Ouvrir le DDC</span><span class="en">Open the design file</span> ↗</a></div></div>
+<figure class="fig-card"><img src="assets/img/sumo-cny70.jpg" alt="Capteur réflectif CNY70 utilisé pour la détection de ligne." loading="lazy"><figcaption><span class="fr">Capteur réflectif CNY70 utilisé pour la détection de ligne.</span><span class="en">CNY70 reflective sensor used for line detection.</span></figcaption></figure></div></div></section><section class="band" id="fabrication"><div class="wrap"><div class="kicker"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></div><h2><span class="fr">Dossier de fabrication (DDF)</span><span class="en">Manufacturing file (DDF)</span></h2>
+<div class="split"><div><p><span class="fr">La phase de réalisation inclut le routage complet de la carte. Les livrables :</span><span class="en">The build phase includes full board routing. Deliverables:</span></p>
+<ul class="clean"><li><span class="fr">Schéma propre avec labels fonctionnels</span><span class="en">Clean schematic with functional labels</span></li><li><span class="fr">Typon à l'échelle 1:1 pour la gravure</span><span class="en">1:1 artwork for etching</span></li><li><span class="fr">Plan d'implantation des composants et plan de perçage</span><span class="en">Component placement and drilling plans</span></li><li><span class="fr">Nomenclature complète (BOM) pour l'approvisionnement</span><span class="en">Full bill of materials (BOM) for purchasing</span></li></ul>
+<div class="btns"><a class="btn ghost" href="assets/docs/Sumo_DDF.pdf"><span class="fr">Ouvrir le DDF</span><span class="en">Open the manufacturing file</span> ↗</a></div></div>
+<figure class="fig-card"><img src="assets/img/sumo-fabrication.png" alt="Schéma d&#x27;implantation des composants." loading="lazy"><figcaption><span class="fr">Schéma d'implantation des composants.</span><span class="en">Component placement drawing.</span></figcaption></figure></div></div></section><section class="band alt" id="verification"><div class="wrap"><div class="kicker"><span class="fr">Vérification</span><span class="en">Verification</span></div><h2><span class="fr">Dérisquage et validation</span><span class="en">De-risking and validation</span></h2>
+<div class="split"><div><p><span class="fr">Des simulations Proteus/SPICE ont montré le bon fonctionnement de chaque étage (puissance, détection) puis de l'architecture globale. Une matrice de conformité relie chaque essai à une exigence du cahier des charges.</span><span class="en">Proteus/SPICE simulations showed each stage (power, detection) and then the whole architecture working. A compliance matrix links every test to a requirement of the specification.</span></p>
+<div class="btns"><a class="btn" href="https://drive.google.com/drive/u/0/folders/1zvShyXUbQo1hT0nyXGh__zEEIacyu7xr"><span class="fr">Vidéos de vérification</span><span class="en">Verification videos</span> ↗</a></div></div>
+<div class="proof" style="--c:var(--c-verifier)"><b><span class="fr">Méthode de vérification</span><span class="en">Verification method</span></b><ul class="clean" style="margin-top:8px"><li><span class="fr">Simulation de chaque bloc physique</span><span class="en">Simulation of each physical block</span></li><li><span class="fr">Essais sur le prototype</span><span class="en">Tests on the prototype</span></li><li><span class="fr">Matrice de conformité exigence par exigence</span><span class="en">Requirement-by-requirement compliance matrix</span></li></ul></div></div></div></section>
+<section class="band alt" id="ac"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel BUT GEII</span><span class="en">BUT GEII framework</span></div>
+<h2><span class="fr">Apprentissages critiques démontrés</span><span class="en">Critical learning outcomes demonstrated</span></h2>
+<p class="muted"><span class="fr">Chaque ligne renvoie à un apprentissage critique du référentiel de compétences, prouvé par ce projet.</span><span class="en">Each line points to a learning outcome of the skills framework, evidenced by this project.</span></p>
+<div class="grid g2"><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.01</b> · <span class="fr">Produire une analyse fonctionnelle d'un système simple</span><span class="en">Produce a functional analysis of a simple system</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.02</b> · <span class="fr">Réaliser un prototype pour des solutions techniques matériel et/ou logiciel</span><span class="en">Build a prototype for hardware and/or software solutions</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.03</b> · <span class="fr">Rédiger un dossier de fabrication à partir d'un dossier de conception</span><span class="en">Write a manufacturing file from a design file</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC21.02</b> · <span class="fr">Dérisquer les solutions techniques retenues</span><span class="en">De-risk the selected technical solutions</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC22.01</b> · <span class="fr">Identifier les tests et mesures à mettre en place pour valider le fonctionnement d'un système</span><span class="en">Identify the tests and measurements needed to validate a system</span></div><div class="proof c-maintenir" style="--c:#f2c318"><b>AC23.02</b> · <span class="fr">Exécuter une opération de maintenance (corrective, préventive, améliorative)</span><span class="en">Carry out a maintenance operation (corrective, preventive, improvement)</span></div></div>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Voir la matrice complète</span><span class="en">See the full matrix</span></a></div>
+</div></section>
 </main>
-
-<footer class="footer">
-  <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-</footer>
-
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

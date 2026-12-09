@@ -1,334 +1,82 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jeu de Rapidité Collaboratif (JRC) : conception et fabrication du module joueur autour d'un ATmega328P, de LED RGB, d'un buzzer et d'une liaison USB-UART.">
-    <title>Jeu de Rapidité Collaboratif (JRC) - Projet</title>
-    <link rel="stylesheet" type="text/css" href="theme.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;400;600&display=swap" rel="stylesheet">
-    <style>
-        /* Styles de layout pour les détails du projet */
-        .detail-layout { display: flex; gap: 30px; align-items: flex-start; }
-
-        .side-list {
-            position: sticky;
-            top: 100px;
-            width: 250px;
-            min-width: 250px;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-            padding: 20px;
-        }
-
-        .side-list a {
-            text-decoration: none;
-            color: var(--text-muted);
-            font-weight: 500;
-            font-size: 0.9rem;
-            transition: color 0.3s;
-        }
-
-        .side-list a:hover { color: var(--primary-color); }
-
-        .detail-stack { flex-grow: 1; display: flex; flex-direction: column; gap: 24px; width: 100%; min-width: 0; }
-
-        .detail-section { padding: 30px; }
-
-        .tech-list {
-            list-style: none;
-            margin-top: 16px;
-            padding: 0;
-        }
-
-        .tech-list li {
-            margin-bottom: 12px;
-            padding-left: 20px;
-            position: relative;
-            line-height: 1.6;
-        }
-
-        .tech-list li::before {
-            content: "→";
-            position: absolute;
-            left: 0;
-            color: var(--primary-color);
-        }
-
-        .section-image {
-            width: 100%;
-            height: auto;
-            max-height: 400px;
-            object-fit: contain; /* Évite de couper les schémas et typons */
-            border-radius: 8px;
-            margin-top: 24px;
-            background-color: #fafafa;
-            border: 1px solid #eaeaea;
-            display: block;
-        }
-
-        .chip-row {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
-
-        .tag-tech {
-            background: #f0f0f0;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: bold;
-            color: #555;
-        }
-
-        .choice-block { margin-top: 28px; padding-top: 20px; border-top: 1px solid #eaeaea; }
-        .choice-block h3 { margin-bottom: 4px; }
-
-        .table-wrap { overflow-x: auto; margin-top: 20px; }
-
-        .data-table {
-            width: 100%;
-            border-collapse: collapse;
-            font-size: 0.9rem;
-        }
-
-        .data-table th,
-        .data-table td {
-            padding: 8px 12px;
-            border: 1px solid #eaeaea;
-            text-align: left;
-        }
-
-        .data-table th { background: #f5f5f5; }
-
-        .image-pair { display: flex; gap: 20px; margin-top: 24px; }
-        .image-pair .section-image { flex: 1; width: calc(50% - 10px); margin-top: 0; }
-
-        @media (max-width: 768px) {
-            .detail-layout { flex-direction: column; }
-            .side-list { position: static; width: 100%; min-width: 100%; }
-            .image-pair { flex-direction: column; }
-            .image-pair .section-image { width: 100%; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeu de rapidité collaboratif (JRC) — Dionísio Hebo</title>
+<meta name="claude:search" content="Page projet du portfolio GEII : Jeu de rapidité collaboratif (JRC). Module joueur : carte ATmega328P, LED RGB, buzzer et USB-UART, de la conception à la carte CMS soudée. Photos, figures des dossiers techniques et compétences du référentiel validées.">
+<meta name="title-fr" content="Jeu de rapidité collaboratif (JRC) — Dionísio Hebo"><meta name="title-en" content="Collaborative reaction game (JRC) — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar">
-            <a class="brand" href="index.html"><strong>Dionísio Hebo</strong><span>Électronique & Systèmes Embarqués</span></a>
-            <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-            <div class="nav-links" data-nav>
-                <a href="index.html">Accueil</a>
-                <a href="about-me.html">Profil</a>
-                <a href="portfolio.html">Compétences GEII</a>
-                <a href="projets-personnels.html">Projets personnels</a>
-                <a href="angola.html">Angola</a>
-                <a href="contact.html">Contact</a>
-            </div>
-            <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-        </nav>
-    </header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html" aria-current=page><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-    <main class="section">
-        <div class="container">
-            <a href="portfolio.html" style="text-decoration: none; font-weight: 600; font-size: 0.9rem; color: #666;">← Retour aux Compétences GEII</a>
-
-            <div class="surface page-hero" style="margin-top: 20px; padding: 40px;">
-                <span class="eyebrow">Électronique embarquée & Conception de carte</span>
-                <h1 style="margin-top:16px;">Jeu de Rapidité Collaboratif (JRC)</h1>
-
-                <p class="muted" style="margin-top:16px; max-width:75ch; line-height: 1.6;">
-                    Pour ce projet, il nous fallait concevoir le <strong>module joueur (MJ)</strong> d'un jeu de rapidité collaboratif : une carte électronique comportant quatre boutons de jeu, quatre LED RGB, une LED d'état, un buzzer et un bouton de réinitialisation, le tout piloté par un microcontrôleur et relié à un ordinateur par USB.
-                </p>
-                <p class="muted" style="margin-top:16px; max-width:75ch; line-height: 1.6;">
-                    Ce projet couvre l'ensemble du cycle de développement d'un produit électronique : de l'analyse du cahier des charges au choix argumenté de chaque composant, puis de la conception du schéma électrique au routage, au perçage et à la fabrication de la carte.
-                </p>
-                <p class="muted" style="margin-top:16px; max-width:75ch; line-height: 1.6;">
-                    Projet réalisé en équipe de trois (P. Dias, K. Thiaw et moi-même) à l'IUT GEII de Bordeaux.
-                </p>
-                <div class="project-footer">
-                    <a class="button" href="assets/docs/JRC-CDC.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le CDC</a>
-                </div>
-                <div class="chip-row">
-                    <span class="tag-tech">ATmega328P</span>
-                    <span class="tag-tech">LED RGB</span>
-                    <span class="tag-tech">USB-UART</span>
-                    <span class="tag-tech">CMS / Refusion</span>
-                    <span class="tag-tech">Conception de PCB</span>
-                </div>
-            </div>
-            <img src="assets/projects/jrc-carte.jpg" alt="Vue d'ensemble de la carte du module joueur JRC" class="section-image">
-
-            <div class="detail-layout" style="margin-top:30px;">
-                <aside class="surface side-list card">
-                    <h4 style="margin-bottom: 15px; font-size: 0.8rem; text-transform: uppercase; color: #999;">Navigation</h4>
-                    <a href="#analyse">Architecture électronique</a>
-                    <a href="#solutions">Choix techniques</a>
-                    <a href="#fabrication">Fabrication de la carte</a>
-                    <a href="#bilan">Bilan</a>
-                </aside>
-
-                <div class="detail-stack">
-
-                    <section class="detail-section surface" id="analyse">
-                        <span class="eyebrow">Architecture</span>
-                        <h2 style="margin-top:14px;">Architecture électronique</h2>
-                        <p class="muted" style="margin-top:16px;">
-                            Le module joueur se découpe en quatre blocs. Trois d'entre eux suivent le chemin de l'information, de l'appui du joueur jusqu'à l'affichage de la couleur puis au son ; le quatrième alimente les trois autres :
-                        </p>
-                        <ul class="tech-list">
-                            <li><strong>Acquisition :</strong> quatre boutons de jeu à tige pour capuchon, un bouton de réinitialisation à profil bas, et la liaison USB-UART qui reçoit les commandes de l'ordinateur.</li>
-                            <li><strong>Traitement :</strong> un microcontrôleur ATmega328P-AU cadencé à 16 MHz par un quartz externe, qui exécute les algorithmes de jeu, gère le chronométrage et la communication série.</li>
-                            <li><strong>Action :</strong> quatre LED RGB de jeu, une LED d'état verte et un buzzer CMS dont la fréquence est générée par le microcontrôleur.</li>
-                            <li><strong>Énergie :</strong> alimentation directe par le bus USB (5 V ± 10 %).</li>
-                        </ul>
-                        <div class="project-footer">
-                            <a class="button" href="assets/docs/DDC_EQ15_v1_1.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDC</a>
-                        </div>
-                        <img src="assets/projects/jrc-synoptique.png" alt="Schéma synoptique de l'architecture électronique du module joueur" class="section-image">
-                    </section>
-
-                    <section class="detail-section surface" id="solutions">
-                        <span class="eyebrow">Conception</span>
-                        <h2 style="margin-top:14px;">Choix techniques justifiés par le cahier des charges</h2>
-                        <p class="muted" style="margin-top:16px;">
-                            Chaque composant a été choisi en fonction des exigences du client, de la liste des composants préférentiels et de la disponibilité chez le fournisseur. Voici les décisions principales.
-                        </p>
-
-                        <div class="choice-block">
-                            <h3>LED de jeu et LED d'état</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                La liste préférentielle ne contenait qu'une seule référence de LED RGB, la <strong>ASMB-MTB0-0B3A2</strong> (anode commune). Elle a été retenue pour les quatre LED de jeu <em>et</em> pour la LED d'état, dont seul le canal vert est utilisé (les deux autres cathodes sont reliées à 5 V pour rester éteintes). Cela évite d'ajouter une référence à la nomenclature.
-                            </p>
-                            <p class="muted" style="margin-top:12px;">
-                                Trois canaux permettent de générer exactement les huit couleurs codées de 0 à 7 dans le CDC : le code est la représentation binaire de l'état des canaux (bit 0 = rouge, bit 1 = vert, bit 2 = bleu).
-                            </p>
-                            <div class="table-wrap">
-                                <table class="data-table">
-                                    <thead>
-                                        <tr><th>Code</th><th>Couleur</th><th>Rouge</th><th>Vert</th><th>Bleu</th></tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr><td>0</td><td>Éteint</td><td>0</td><td>0</td><td>0</td></tr>
-                                        <tr><td>1</td><td>Rouge</td><td>1</td><td>0</td><td>0</td></tr>
-                                        <tr><td>2</td><td>Vert</td><td>0</td><td>1</td><td>0</td></tr>
-                                        <tr><td>3</td><td>Jaune</td><td>1</td><td>1</td><td>0</td></tr>
-                                        <tr><td>4</td><td>Bleu</td><td>0</td><td>0</td><td>1</td></tr>
-                                        <tr><td>5</td><td>Magenta</td><td>1</td><td>0</td><td>1</td></tr>
-                                        <tr><td>6</td><td>Cyan</td><td>0</td><td>1</td><td>1</td></tr>
-                                        <tr><td>7</td><td>Blanc</td><td>1</td><td>1</td><td>1</td></tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Buzzer</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Deux modèles étaient proposés : un buzzer traversant et le <strong>PKMCS0909E4000-R1</strong> en CMS. Aucun n'ayant d'oscillateur interne, la fréquence est générée par le microcontrôleur, ce qui répond à l'exigence de fréquence ajustable. Le modèle CMS a été choisi car c'est le seul compatible avec une soudure à refusion en une seule passe. Sa fréquence de résonance est de 4 kHz, où un niveau sonore minimal de 65 dB est garanti.
-                            </p>
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Alimentation</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Le bus USB fournit 5 V ± 10 %, soit 4,5 à 5,5 V, ce qui couvre directement la tension minimale de 4,5 V requise par l'ATmega328P à 16 MHz. Les deux régulateurs préférentiels ont été écartés :
-                            </p>
-                            <ul class="tech-list">
-                                <li><strong>LM1117MPX-50 :</strong> sa tension de décrochage de 1,07 V impose une entrée d'au moins 6,07 V, alors que l'USB ne dépasse pas 5,5 V.</li>
-                                <li><strong>LM1117MPX-33 :</strong> à 3,3 V, le microcontrôleur ne peut pas tenir 16 MHz, ce qui dégraderait le chronométrage et les débits de la liaison série.</li>
-                            </ul>
-                            <p class="muted" style="margin-top:12px;">
-                                L'alimentation directe par VBUS est donc la seule solution conforme : un composant en moins, un coût réduit et aucune chute de tension supplémentaire.
-                            </p>
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Interface USB-UART</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Deux circuits ont été comparés : le FT230XS-R et le <strong>CY7C65213-28PVXIT</strong>. Le premier convenait fonctionnellement, mais le fournisseur ne l'annonçait disponible qu'à partir d'avril 2027. Nous avons donc retenu le CY7C65213, qui répond aux mêmes exigences et était disponible immédiatement.
-                            </p>
-                            <img src="assets/projects/jrc-disponibilite.png" alt="Disponibilité fabricant du CY7C65213-28PVXIT" class="section-image">
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Quartz</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Le quartz <strong>ABM7-16.000MHZ-D2Y-T</strong> (précision de 50 ppm) a été préféré au résonateur céramique CSTNE16M0V53L000R0, dont la tolérance d'environ ± 0,5 % (5000 ppm) est trop large pour garantir une communication USB stable et fiable.
-                            </p>
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Boutons</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Pour les quatre boutons de jeu, le <strong>MCDTS2-4N</strong> a été retenu car sa tige permet de monter un capuchon et facilite les appuis rapides. Le bouton de réinitialisation, lui, doit être à profil bas et sans capuchon afin d'éviter tout déclenchement accidentel en pleine partie.
-                            </p>
-                        </div>
-
-                        <div class="choice-block">
-                            <h3>Microcontrôleur</h3>
-                            <p class="muted" style="margin-top:12px;">
-                                Le module doit s'adapter à plusieurs modes de jeu, acquérir les appuis, les traiter et piloter les actionneurs. Parmi les deux références en stock, le choix s'est appuyé sur une fiche d'aide à la décision (FAD) ; le <strong>ATmega328P-AU</strong> a été retenu.
-                            </p>
-                        </div>
-
-                        <div class="project-footer">
-                            <a class="button" href="assets/docs/DDC_EQ15_v1_1.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDC</a>
-                        </div>
-                    </section>
-
-                    <section class="detail-section surface" id="fabrication">
-                        <span class="eyebrow">Réalisation</span>
-                        <h2 style="margin-top:14px;">Fabrication de la carte</h2>
-                        <p class="muted" style="margin-top:16px;">
-                            Le dossier de fabrication (DDF) regroupe tous les documents permettant de produire la carte en série :
-                        </p>
-                        <ul class="tech-list">
-                            <li><strong>Schéma électrique :</strong> organisé en quatre blocs (acquisition, traitement, action, énergie), comme l'architecture.</li>
-                            <li><strong>Nomenclature :</strong> composants référencés chez Farnell, en boîtier 1206 pour les passifs afin de faciliter le montage.</li>
-                            <li><strong>Typons :</strong> faces top et bottom à l'échelle 1, utilisables directement comme masques de gravure.</li>
-                            <li><strong>Plan de perçage :</strong> trous de 0,4 mm, 0,95 mm, 1,2 mm et 2,3 mm, plus quatre trous de 3,2 mm pour la fixation de la carte.</li>
-                            <li><strong>Schéma d'implantation :</strong> position de chaque composant sur la carte.</li>
-                        </ul>
-                        <div class="project-footer">
-                            <a class="button" href="assets/docs/DDF_EQ15_v1_1.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDF</a>
-                        </div>
-                        <img src="assets/projects/jrc-schema.png" alt="Schéma électrique de la carte JRC" class="section-image">
-
-                        <div class="image-pair">
-                            <img src="assets/projects/jrc-typon-top.png" alt="Typon top de la carte JRC" class="section-image">
-                            <img src="assets/projects/jrc-typon-bottom.png" alt="Typon bottom de la carte JRC" class="section-image">
-                        </div>
-
-                        <div class="image-pair">
-                            <img src="assets/projects/jrc-implantation.png" alt="Schéma d'implantation de la carte JRC" class="section-image">
-                            <img src="assets/projects/jrc-3d-top.png" alt="Modèle 3D de la face top de la carte JRC" class="section-image">
-                        </div>
-                    </section>
-
-                    <section class="detail-section surface" id="bilan">
-                        <span class="eyebrow">Bilan</span>
-                        <h2 style="margin-top:14px;">Ce que j'ai retenu</h2>
-                        <ul class="tech-list">
-                            <li><strong>Justifier chaque choix :</strong> rattacher chaque composant à une exigence du cahier des charges (tension, fréquence, refusion, coût, disponibilité).</li>
-                            <li><strong>Anticiper les contraintes d'approvisionnement :</strong> un composant parfait sur le papier n'est utile que s'il est disponible dans les délais.</li>
-                            <li><strong>Documenter pour reproduire :</strong> produire un dossier de fabrication complet qui permet au client de lancer une production en série.</li>
-                        </ul>
-                    </section>
-                </div>
-            </div>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-    </footer>
-    <script src="app.js"></script>
+<section class="band"><div class="wrap">
+<a class="back" href="projets.html">← <span class="fr">Tous les projets</span><span class="en">All projects</span></a>
+<div class="phero"><div>
+<div class="kicker">SAÉ BUT3</div>
+<h1><span class="fr">Jeu de rapidité collaboratif (JRC)</span><span class="en">Collaborative reaction game (JRC)</span></h1>
+<p><span class="fr">Conception du module joueur d'un jeu de rapidité collaboratif : une carte avec quatre boutons, quatre LED RGB, une LED d'état, un buzzer et un bouton de réinitialisation, pilotée par microcontrôleur et reliée au PC en USB. Du cahier des charges à la carte CMS soudée.</span><span class="en">Designing the player module of a collaborative reaction game: a board with four buttons, four RGB LEDs, a status LED, a buzzer and a reset button, driven by a microcontroller and connected to a PC over USB. From specification to soldered SMD board.</span></p>
+<ul class="tags"><li>ATmega328P</li><li>KiCad</li><li>CMS / refusion</li><li>USB-UART</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><a class="chip c-concevoir" href="competences.html#concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></a> <a class="chip c-verifier" href="competences.html#verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></a> <a class="chip c-implanter" href="competences.html#implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></a></div>
+<div class="btns"><a class="btn" href="assets/docs/JRC_CDC.pdf"><span class="fr">Cahier des charges</span><span class="en">Specification</span> ↗</a><a class="btn ghost" href="assets/docs/JRC_DDC_EQ15.pdf"><span class="fr">DDC</span><span class="en">Design file</span> ↗</a><a class="btn ghost" href="assets/docs/JRC_DDF_EQ15.pdf"><span class="fr">DDF</span><span class="en">Manufacturing file</span> ↗</a></div>
+</div><img src="assets/img/jrc-carte.jpg" alt="Jeu de rapidité collaboratif (JRC)"></div>
+<div class="facts"><div><b>ATmega328P-AU</b><span><span class="fr">16 MHz, quartz</span><span class="en">16 MHz, crystal</span></span></div><div><b>4 + 1</b><span><span class="fr">LED RGB</span><span class="en">RGB LEDs</span></span></div><div><b>5 V USB</b><span><span class="fr">sans régulateur</span><span class="en">no regulator</span></span></div><div><b>3</b><span><span class="fr">équipiers</span><span class="en">team members</span></span></div></div>
+</div></section>
+<nav class="toc" aria-label="Sections"><a href="#architecture"><span class="fr">Architecture</span><span class="en">Architecture</span></a><a href="#choix"><span class="fr">Choix techniques</span><span class="en">Choices</span></a><a href="#conception"><span class="fr">Conception</span><span class="en">Design</span></a><a href="#fabrication"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></a><a href="#essais"><span class="fr">Essais</span><span class="en">Tests</span></a><a href="#bilan"><span class="fr">Bilan</span><span class="en">Takeaways</span></a><a href="#ac"><span class="fr">Compétences validées</span><span class="en">Skills demonstrated</span></a></nav>
+<section class="band" id="architecture"><div class="wrap"><div class="kicker"><span class="fr">Architecture</span><span class="en">Architecture</span></div><h2><span class="fr">Un module joueur en quatre blocs</span><span class="en">A four-block player module</span></h2>
+<div class="split"><div><ul class="clean">
+<li><span class="fr"><b>Acquisition</b> : quatre boutons de jeu à tige pour capuchon, un bouton de réinitialisation à profil bas et la liaison USB-UART qui reçoit les commandes du PC.</span><span class="en"><b>Acquisition</b>: four game buttons with cap stems, a low-profile reset button, and the USB-UART link receiving commands from the PC.</span></li>
+<li><span class="fr"><b>Traitement</b> : ATmega328P-AU cadencé à 16 MHz par quartz externe ; il exécute les jeux, le chronométrage et la communication série.</span><span class="en"><b>Processing</b>: ATmega328P-AU clocked at 16 MHz by an external crystal; it runs the games, timing and serial communication.</span></li>
+<li><span class="fr"><b>Action</b> : quatre LED RGB de jeu, une LED d'état verte et un buzzer CMS piloté en fréquence par le microcontrôleur.</span><span class="en"><b>Action</b>: four RGB game LEDs, a green status LED and an SMD buzzer whose frequency is set by the microcontroller.</span></li>
+<li><span class="fr"><b>Énergie</b> : alimentation directe par le bus USB (5 V ± 10 %).</span><span class="en"><b>Power</b>: supplied directly from the USB bus (5 V ± 10%).</span></li></ul>
+<p class="note"><span class="fr">Projet en équipe de trois (P. Dias, K. Thiaw et moi-même) à l'IUT GEII de Bordeaux.</span><span class="en">Team project of three (P. Dias, K. Thiaw and me) at IUT GEII Bordeaux.</span></p></div>
+<figure class="fig-card"><img src="assets/img/jrc-synoptique.png" alt="Architecture électronique du module joueur." loading="lazy"><figcaption><span class="fr">Architecture électronique du module joueur.</span><span class="en">Electronic architecture of the player module.</span></figcaption></figure></div></div></section><section class="band alt" id="choix"><div class="wrap"><div class="kicker"><span class="fr">Choix techniques</span><span class="en">Technical choices</span></div><h2><span class="fr">Chaque composant justifié par le cahier des charges</span><span class="en">Every component justified by the specification</span></h2>
+<div class="grid g2">
+<div class="proof"><b><span class="fr">LED de jeu et d'état</span><span class="en">Game and status LEDs</span></b><p><span class="fr">Une seule LED RGB dans la liste préférentielle : l'ASMB-MTB0-0B3A2 (anode commune), utilisée aussi pour la LED d'état (canal vert seul). Trois canaux donnent les huit couleurs codées de 0 à 7 : bit 0 = rouge, bit 1 = vert, bit 2 = bleu.</span><span class="en">Only one RGB LED on the preferred list: the ASMB-MTB0-0B3A2 (common anode), also used for the status LED (green channel only). Three channels give the eight colours coded 0 to 7: bit 0 = red, bit 1 = green, bit 2 = blue.</span></p></div>
+<div class="proof"><b><span class="fr">Alimentation</span><span class="en">Power supply</span></b><p><span class="fr">L'USB fournit 4,5 à 5,5 V, ce qui couvre les 4,5 V exigés par l'ATmega328P à 16 MHz. Le LM1117-5.0 (décrochage 1,07 V, entrée ≥ 6,07 V) et le LM1117-3.3 (16 MHz impossible à 3,3 V) ont été écartés : alimentation directe par VBUS.</span><span class="en">USB supplies 4.5 to 5.5 V, covering the 4.5 V the ATmega328P needs at 16 MHz. The LM1117-5.0 (1.07 V dropout, input ≥ 6.07 V) and LM1117-3.3 (16 MHz impossible at 3.3 V) were ruled out: direct VBUS supply.</span></p></div>
+<div class="proof"><b><span class="fr">Interface USB-UART</span><span class="en">USB-UART interface</span></b><p><span class="fr">Le FT230XS-R convenait, mais le fournisseur ne l'annonçait disponible qu'en avril 2027 : le CY7C65213, conforme et disponible immédiatement, a été retenu.</span><span class="en">The FT230XS-R was suitable, but the supplier listed it as available only from April 2027: the CY7C65213, compliant and in stock, was chosen.</span></p></div>
+<div class="proof"><b><span class="fr">Quartz, buzzer, boutons</span><span class="en">Crystal, buzzer, buttons</span></b><p><span class="fr">Quartz ABM7 16 MHz (50 ppm) plutôt qu'un résonateur céramique (± 0,5 %) pour une liaison série fiable. Buzzer CMS PKMCS0909E4000-R1 compatible refusion en une passe (65 dB min. à 4 kHz). Boutons MCDTS2-4N à capuchon pour des appuis rapides.</span><span class="en">ABM7 16 MHz crystal (50 ppm) instead of a ceramic resonator (± 0.5%) for a reliable serial link. PKMCS0909E4000-R1 SMD buzzer, compatible with single-pass reflow (65 dB min. at 4 kHz). Capped MCDTS2-4N buttons for fast presses.</span></p></div></div>
+<div class="split" style="margin-top:22px"><div class="scroll"><table><thead><tr><th>Code</th><th><span class="fr">Couleur</span><span class="en">Colour</span></th><th>R</th><th>V/G</th><th>B</th></tr></thead><tbody><tr><td>0</td><td><span class="fr">Éteint</span><span class="en">Off</span></td><td>0</td><td>0</td><td>0</td></tr><tr><td>1</td><td><span class="fr">Rouge</span><span class="en">Red</span></td><td>1</td><td>0</td><td>0</td></tr><tr><td>2</td><td><span class="fr">Vert</span><span class="en">Green</span></td><td>0</td><td>1</td><td>0</td></tr><tr><td>3</td><td><span class="fr">Jaune</span><span class="en">Yellow</span></td><td>1</td><td>1</td><td>0</td></tr><tr><td>4</td><td><span class="fr">Bleu</span><span class="en">Blue</span></td><td>0</td><td>0</td><td>1</td></tr><tr><td>5</td><td><span class="fr">Magenta</span><span class="en">Magenta</span></td><td>1</td><td>0</td><td>1</td></tr><tr><td>6</td><td><span class="fr">Cyan</span><span class="en">Cyan</span></td><td>0</td><td>1</td><td>1</td></tr><tr><td>7</td><td><span class="fr">Blanc</span><span class="en">White</span></td><td>1</td><td>1</td><td>1</td></tr></tbody></table></div>
+<figure class="fig-card"><img src="assets/img/jrc-disponibilite.jpg" alt="Disponibilité du FT230XS-R chez le fournisseur au moment du choix." loading="lazy"><figcaption><span class="fr">Disponibilité du FT230XS-R chez le fournisseur au moment du choix.</span><span class="en">FT230XS-R availability at the supplier when choosing.</span></figcaption></figure></div>
+<div class="btns"><a class="btn ghost" href="assets/docs/JRC_DDC_EQ15.pdf"><span class="fr">Ouvrir le DDC</span><span class="en">Open the design file</span> ↗</a></div></div></section><section class="band" id="conception"><div class="wrap"><div class="kicker"><span class="fr">Conception</span><span class="en">Design</span></div><h2><span class="fr">Schéma, routage et modèle 3D sous KiCad</span><span class="en">Schematic, routing and 3D model in KiCad</span></h2>
+<figure class="fig-card"><img src="assets/img/jrc-schema.png" alt="Schéma électrique complet sous KiCad." loading="lazy"><figcaption><span class="fr">Schéma électrique complet sous KiCad.</span><span class="en">Full schematic in KiCad.</span></figcaption></figure>
+<div class="grid g4" style="margin-top:18px"><figure class="fig-card"><img src="assets/img/jrc-typon-top.png" alt="Typon face top." loading="lazy"><figcaption><span class="fr">Typon face top.</span><span class="en">Top-layer artwork.</span></figcaption></figure><figure class="fig-card"><img src="assets/img/jrc-typon-bottom.png" alt="Typon face bottom." loading="lazy"><figcaption><span class="fr">Typon face bottom.</span><span class="en">Bottom-layer artwork.</span></figcaption></figure><figure class="fig-card"><img src="assets/img/jrc-implantation.png" alt="Plan d&#x27;implantation." loading="lazy"><figcaption><span class="fr">Plan d'implantation.</span><span class="en">Placement plan.</span></figcaption></figure><figure class="fig-card"><img src="assets/img/jrc-3d-top.png" alt="Modèle 3D, face top." loading="lazy"><figcaption><span class="fr">Modèle 3D, face top.</span><span class="en">3D model, top side.</span></figcaption></figure></div></div></section><section class="band alt" id="fabrication"><div class="wrap"><div class="kicker"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></div><h2><span class="fr">De la carte nue à la carte soudée</span><span class="en">From bare board to soldered board</span></h2>
+<div class="split"><div><p><span class="fr">Le dossier de fabrication regroupe tout ce qu'il faut pour produire la carte en série : schéma en quatre blocs, nomenclature Farnell (passifs en boîtier 1206), typons à l'échelle 1, plan de perçage (0,4 / 0,95 / 1,2 / 2,3 mm et quatre trous de fixation de 3,2 mm) et schéma d'implantation.</span><span class="en">The manufacturing file holds everything needed to produce the board in series: four-block schematic, Farnell BOM (1206 passives), 1:1 artwork, drilling plan (0.4 / 0.95 / 1.2 / 2.3 mm plus four 3.2 mm mounting holes) and placement drawing.</span></p>
+<p><span class="fr">Les composants CMS ont été posés puis soudés par refusion ; les composants traversants ont été soudés ensuite.</span><span class="en">SMD components were placed and reflow-soldered; through-hole parts were soldered afterwards.</span></p>
+<div class="btns"><a class="btn ghost" href="assets/docs/JRC_DDF_EQ15.pdf"><span class="fr">Ouvrir le DDF</span><span class="en">Open the manufacturing file</span> ↗</a></div></div>
+<div class="grid g2"><figure class="fig-card"><img src="assets/img/jrc-carte.jpg" alt="Carte JRC soudée, face composants (EQ_15)." loading="lazy"><figcaption><span class="fr">Carte JRC soudée, face composants (EQ_15).</span><span class="en">Soldered JRC board, component side (EQ_15).</span></figcaption></figure><figure class="fig-card"><img src="assets/img/jrc-carte-dessous.jpg" alt="Face soudure de la carte." loading="lazy"><figcaption><span class="fr">Face soudure de la carte.</span><span class="en">Solder side of the board.</span></figcaption></figure></div></div></div></section><section class="band" id="essais"><div class="wrap"><div class="kicker"><span class="fr">Essais</span><span class="en">Tests</span></div><h2><span class="fr">Premiers essais de la carte</span><span class="en">First board tests</span></h2>
+<div class="split"><figure class="fig-card"><video src="assets/video/jrc-alimentation.mp4" poster="assets/img/jrc-video-poster.jpg" controls muted playsinline loop preload="metadata"></video><figcaption><span class="fr">Mise sous tension par USB avec un testeur USB : environ 5,13 V et 0,17 A affichés pendant le fonctionnement.</span><span class="en">Power-up over USB through a USB meter: about 5.13 V and 0.17 A shown during operation.</span></figcaption></figure>
+<div><p><span class="fr">La carte est alimentée par USB à travers un testeur qui affiche tension et courant, ce qui permet de contrôler la consommation pendant le fonctionnement. Un contrôle dimensionnel au pied à coulisse complète les vérifications mécaniques. Le dossier de validation (DDV) est en cours de rédaction.</span><span class="en">The board is powered over USB through a meter showing voltage and current, so consumption can be checked in operation. A caliper dimensional check completes the mechanical checks. The validation file (DDV) is being written.</span></p>
+<figure class="fig-card"><img src="assets/img/jrc-mesure.jpg" alt="Contrôle dimensionnel au pied à coulisse." loading="lazy"><figcaption><span class="fr">Contrôle dimensionnel au pied à coulisse.</span><span class="en">Dimensional check with a caliper.</span></figcaption></figure></div></div></div></section><section class="band alt" id="bilan"><div class="wrap"><div class="kicker"><span class="fr">Bilan</span><span class="en">Takeaways</span></div><h2><span class="fr">Ce que j'ai retenu</span><span class="en">What I learned</span></h2>
+<div class="grid g3"><div class="proof"><b><span class="fr">Justifier chaque choix</span><span class="en">Justify every choice</span></b><p><span class="fr">Rattacher chaque composant à une exigence : tension, fréquence, refusion, coût, disponibilité.</span><span class="en">Tie each component to a requirement: voltage, frequency, reflow, cost, availability.</span></p></div>
+<div class="proof"><b><span class="fr">Anticiper l'approvisionnement</span><span class="en">Plan for supply</span></b><p><span class="fr">Un composant parfait sur le papier n'est utile que s'il est disponible dans les délais.</span><span class="en">A component that is perfect on paper is only useful if it can be delivered on time.</span></p></div>
+<div class="proof"><b><span class="fr">Documenter pour reproduire</span><span class="en">Document to reproduce</span></b><p><span class="fr">Un dossier de fabrication complet permet au client de lancer une production en série.</span><span class="en">A complete manufacturing file lets the client start series production.</span></p></div></div></div></section>
+<section class="band alt" id="ac"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel BUT GEII</span><span class="en">BUT GEII framework</span></div>
+<h2><span class="fr">Apprentissages critiques démontrés</span><span class="en">Critical learning outcomes demonstrated</span></h2>
+<p class="muted"><span class="fr">Chaque ligne renvoie à un apprentissage critique du référentiel de compétences, prouvé par ce projet.</span><span class="en">Each line points to a learning outcome of the skills framework, evidenced by this project.</span></p>
+<div class="grid g2"><div class="proof c-concevoir" style="--c:#e3262d"><b>AC31.02</b> · <span class="fr">Prouver la pertinence de ses choix technologiques</span><span class="en">Prove that technology choices are relevant</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC31.03</b> · <span class="fr">Rédiger un dossier de conception</span><span class="en">Write a design file</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC32.03</b> · <span class="fr">Produire une procédure d'essais pour valider la conformité d'un système</span><span class="en">Produce a test procedure to validate a system's compliance</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC24.01ESE</b> · <span class="fr">Appliquer une procédure de fabrication pour implanter les composants matériels et/ou logiciels dans un système</span><span class="en">Apply a manufacturing procedure to implement hardware and/or software components in a system</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC24.02ESE</b> · <span class="fr">Évaluer la conformité du système</span><span class="en">Assess the system's compliance</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC34.03ESE</b> · <span class="fr">Produire le dossier de conformité du système en gérant le versionnage</span><span class="en">Produce the system's compliance file with version control</span></div></div>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Voir la matrice complète</span><span class="en">See the full matrix</span></a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

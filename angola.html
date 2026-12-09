@@ -1,146 +1,44 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Découvrez l'Angola à travers le regard de Dionísio Hebo : paysages et symboles nationaux.">
-  <title>Angola | Galerie & Culture</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="theme.css">
-  <style>
-    /* Sugestão de CSS para garantir que a galeria fique perfeita */
-    .angola-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
-      margin-top: 24px;
-    }
-    .angola-card img {
-      width: 100%;
-      height: 250px; /* Altura fixa para manter o alinhamento */
-      object-fit: cover;
-      display: block;
-    }
-    .notice {
-      padding: 15px;
-      background: rgba(0,0,0,0.05);
-      border-radius: 8px;
-      font-size: 0.9rem;
-      border-left: 4px solid var(--primary-color, #ccc);
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angola — Dionísio Hebo</title>
+<meta name="claude:search" content="Page personnelle sur l&#x27;Angola : bref historique, drapeau, carte, et trois symboles (chutes de Kalandula, fleuve Kwanza, palanca negra) avec photos.">
+<meta name="title-fr" content="Angola — Dionísio Hebo"><meta name="title-en" content="Angola — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html"><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html" aria-current=page><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-<header class="site-header">
-  <nav class="navbar">
-    <a class="brand" href="index.html">
-      <strong>Dionísio Hebo</strong>
-      <span>Électronique & Systèmes Embarqués</span>
-    </a>
-    <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-    <div class="nav-links" data-nav>
-      <a href="index.html">Accueil</a>
-      <a href="about-me.html">Profil</a>
-      <a href="portfolio.html">Compétences GEII</a>
-      <a href="projets-personnels.html">Projets personnels</a>
-      <a class="active" href="angola.html">Angola</a>
-      <a href="contact.html">Contact</a>
-    </div>
-    <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-  </nav>
-</header>
-
-<main class="section">
-  <div class="container surface page-hero" style="padding: 30px;">
-    <span class="eyebrow">Culture & Paysages</span>
-    <h1 style="margin-top:16px;">Quelques images fortes de l’Angola</h1>
-    <p class="muted" style="margin-top:18px; max-width:72ch;">
-      Cette page est une invitation au voyage à travers mon pays d'origine. Elle présente trois symboles majeurs qui illustrent la richesse naturelle et l'identité de l'Angola.
-    </p>
-  </div>
-
-  <div class="container section-spacing surface card-padding" style="padding: 30px;">
-    <span class="eyebrow">Histoire de l'Angola</span>
-    <h2 style="margin-top:16px;">Un bref aperçu historique</h2>
-    <p class="muted" style="margin-top:18px; max-width:72ch; line-height:1.75;">
-      L'Angola a une histoire riche qui remonte à des royaumes précoloniaux et à des cultures africaines anciennes. Colonisée par le Portugal au XVIe siècle, elle a connu une longue lutte pour l'indépendance, obtenue le 11 novembre 1975. Après une guerre civile prolongée, le pays a retrouvé la paix en 2002 et a depuis entrepris des efforts de reconstruction et de développement économique, tout en célébrant sa diversité culturelle et sa résilience.
-    </p>
-    <p class="muted" style="margin-top:12px; max-width:72ch; line-height:1.75;">
-      Aujourd'hui, l'Angola est reconnue pour ses paysages variés, ses traditions musicales, son art populaire et son histoire de résistance. Cette page met en lumière quelques-uns des symboles les plus forts de cette identité.
-    </p>
-  </div>
-
-  <div class="container angola-grid">
-    <article class="angola-card card">
-      <img src="assets/nature/angola-flag.jpg" alt="Drapeau de l'Angola">
-      <div class="angola-body" style="padding: 20px;">
-        <span class="eyebrow">Symbole national</span>
-        <h2 style="margin-top:8px;">Drapeau de l'Angola</h2>
-        <p class="muted" style="margin-top:12px;">Le drapeau angolais est composé de rouge et de noir, avec une étoile, un engrenage et une machette, symbolisant le sang versé pour la liberté, la matière et les ouvriers.</p>
-      </div>
-    </article>
-
-    <article class="angola-card card">
-      <img src="assets/nature/angola-afrique.png" alt="Carte de l'Angola en Afrique">
-      <div class="angola-body" style="padding: 20px;">
-        <span class="eyebrow">Géographie</span>
-        <h2 style="margin-top:8px;">Angola en Afrique</h2>
-        <p class="muted" style="margin-top:12px;">L'Angola est situé sur la côte sud-ouest de l'Afrique, bordé par l'océan Atlantique, la Namibie, la République démocratique du Congo et la Zambie.</p>
-      </div>
-    </article>
-  </div>
-
-  <div class="container angola-grid">
-    <!-- Card 1: Kalandula -->
-    <article class="angola-card card">
-      <img src="assets/nature/Kalandula_Falls_C.jpg" alt="Quedas de Kalandula">
-      <div class="angola-body" style="padding: 20px;">
-        <span class="eyebrow">Nature</span>
-        <h2 style="margin-top:8px;">Quedas de Kalandula</h2>
-        <p class="muted" style="margin-top:12px;">Situées dans la province de Malanje, ces chutes comptent parmi les plus imposantes d'Afrique, offrant un spectacle de force et de sérénité.</p>
-        <div style="margin-top: 15px;">
-           <a href="https://fr.wikipedia.org/wiki/Chutes_de_Kalandula" target="_blank" rel="noopener" class="contact-link">En savoir plus →</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Card 2: Rio Kwanza -->
-    <article class="angola-card card">
-      <img src="assets/nature/960px-Cuanza_river_near_Dondo,_Angola.jpg" alt="Rio Kwanza">
-      <div class="angola-body" style="padding: 20px;">
-        <span class="eyebrow">Ressource</span>
-        <h2 style="margin-top:8px;">Rio Kwanza</h2>
-        <p class="muted" style="margin-top:12px;">Berceau de la biodiversité et source majeure d'énergie hydraulique, le Kwanza est le fleuve emblématique qui unit le pays.</p>
-        <div style="margin-top: 15px;">
-           <a href="https://fr.wikipedia.org/wiki/Kwanza_(fleuve)" target="_blank" rel="noopener" class="contact-link">En savoir plus →</a>
-        </div>
-      </div>
-    </article>
-
-    <!-- Card 3: Palanca Negra -->
-    <article class="angola-card card">
-      <img src="assets/nature/palanca_negra.jpg" alt="Palanca negra gigante">
-      <div class="angola-body" style="padding: 20px;">
-        <span class="eyebrow">Symbole National</span>
-        <h2 style="margin-top:8px;">Palanca negra gigante</h2>
-        <p class="muted" style="margin-top:12px;">L'hippotrague noir géant est une espèce rare et protégée, symbole de la résilience et de la fierté de la nation angolaise.</p>
-        <div style="margin-top: 15px;">
-           <a href="https://fr.wikipedia.org/wiki/Hippotrague_noir" target="_blank" rel="noopener" class="contact-link">En savoir plus →</a>
-        </div>
-      </div>
-    </article>
-  </div>
-
-  
+<section class="band"><div class="wrap split">
+<div><div class="kicker"><span class="fr">Culture & paysages</span><span class="en">Culture & landscapes</span></div><h1><span class="fr">Angola, mon pays d'origine</span><span class="en">Angola, my home country</span></h1>
+<p><span class="fr">L'Angola a une histoire riche, des royaumes précoloniaux aux cultures africaines anciennes. Colonisé par le Portugal à partir du XVI<sup>e</sup> siècle, le pays obtient son indépendance le 11 novembre 1975 ; après une longue guerre civile, la paix revient en 2002. Il est aujourd'hui reconnu pour la variété de ses paysages, ses musiques et son histoire de résistance.</span><span class="en">Angola has a rich history, from pre-colonial kingdoms to ancient African cultures. Colonised by Portugal from the 16th century, it gained independence on 11 November 1975; after a long civil war, peace returned in 2002. Today it is known for its varied landscapes, its music and its history of resistance.</span></p></div>
+<div class="grid g2"><figure class="fig-card"><img src="assets/img/angola-flag.jpg" alt="Drapeau de l'Angola"><figcaption><span class="fr">Le drapeau : rouge et noir, étoile, roue dentée et machette.</span><span class="en">The flag: red and black, star, cogwheel and machete.</span></figcaption></figure>
+<figure class="fig-card"><img src="assets/img/angola-map.png" alt="L'Angola en Afrique"><figcaption><span class="fr">Sur la côte sud-ouest de l'Afrique.</span><span class="en">On Africa's south-west coast.</span></figcaption></figure></div>
+</div></section>
+<section class="band alt"><div class="wrap"><div class="kicker"><span class="fr">Symboles</span><span class="en">Symbols</span></div><h2><span class="fr">Quelques images fortes</span><span class="en">A few striking places</span></h2>
+<div class="grid g3" style="margin-top:18px"><div class="card"><div class="media"><img src="assets/img/kalandula.jpg" alt="Quedas de Kalandula" loading="lazy"></div><div class="body"><span class="note"><span class="fr">Nature</span><span class="en">Nature</span></span><h3><span class="fr">Quedas de Kalandula</span><span class="en">Kalandula Falls</span></h3><p><span class="fr">Sur la rivière Lucala, dans la province de Malanje : parmi les chutes les plus imposantes d'Afrique, environ 105 m de haut et 410 m de large. Leur nom d'origine a été restauré en 1975.</span><span class="en">On the Lucala river in Malanje province: among Africa's most impressive falls, about 105 m high and 410 m wide. Their original name was restored in 1975.</span></p></div></div><div class="card"><div class="media"><img src="assets/img/kwanza.jpg" alt="Rio Kwanza" loading="lazy"></div><div class="body"><span class="note"><span class="fr">Fleuve</span><span class="en">River</span></span><h3><span class="fr">Rio Kwanza</span><span class="en">Kwanza River</span></h3><p><span class="fr">Plus de 960 km entre les plateaux du centre et l'Atlantique. Il donne son nom à la monnaie et alimente les barrages de Capanda et Laúca, clés de l'énergie du pays.</span><span class="en">Over 960 km from the central plateaus to the Atlantic. It gives the currency its name and feeds the Capanda and Laúca dams, key to the country's energy.</span></p></div></div><div class="card"><div class="media"><img src="assets/img/palanca.jpg" alt="Palanca negra gigante" loading="lazy"></div><div class="body"><span class="note"><span class="fr">Symbole</span><span class="en">Symbol</span></span><h3><span class="fr">Palanca negra gigante</span><span class="en">Giant sable antelope</span></h3><p><span class="fr">Antilope rare, endémique et protégée, symbole de la résilience et de la fierté nationale.</span><span class="en">A rare, endemic and protected antelope, symbol of national resilience and pride.</span></p></div></div></div>
+<div class="proof" style="margin-top:22px"><b><span class="fr">Pedras Negras de Pungo-a-Ndongo</span><span class="en">Black Rocks of Pungo-a-Ndongo</span></b><p><span class="fr">Immenses formations rocheuses de la province de Malanje, ancienne capitale du royaume de Ndongo. La légende dit que les empreintes de la reine Njinga Mbandi y sont encore visibles.</span><span class="en">Huge rock formations in Malanje province, former capital of the Kingdom of Ndongo. Legend says Queen Njinga Mbandi's footprints can still be seen there.</span></p></div>
+</div></section>
 </main>
-
-<footer class="footer">
-  <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-</footer>
-
-<script src="app.js"></script>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>

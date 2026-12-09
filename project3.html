@@ -1,212 +1,70 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Analyse technique du Kart à hélice : propulsion brushless et liaison infrarouge.">
-    <title>Kart à Hélice | Projet Technique - Dionísio Hebo</title>
-    <link rel="stylesheet" type="text/css" href="theme.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        /* Ajuste para a imagem principal do topo */
-        .project-visual {
-            width: 100%;
-            height: auto;
-            max-height: 450px;
-            object-fit: contain; /* Garante que a foto completa do protótipo apareça sem cortes */
-            border-radius: 12px;
-            margin: 20px 0;
-            background-color: #fcfcfc;
-            display: block;
-        }
-
-        .spec-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
-        
-        /* Style ajusté para as imagens de cada seção técnica */
-        .section-image {
-            width: 100%;
-            height: auto;
-            max-height: 400px;
-            object-fit: contain; /* Excelente para diagramas e esquemas elétricos, pois evita cortes nas bordas */
-            border-radius: 8px;
-            margin-top: 24px;
-            background-color: #fafafa;
-            border: 1px solid #eaeaea;
-            display: block;
-        }
-
-        .test-photos-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr; /* Duas colunas iguais */
-    gap: 20px; /* Espaço entre as fotos */
-    margin-top: 24px;
-}
-
-.test-photos-grid img {
-    width: 100%;
-    height: auto; /* Deixa a altura automática para respeitar a proporção da foto */
-    aspect-ratio: 16 / 9; /* Força todas as imagens a terem a mesma proporção widescreen */
-    object-fit: contain; /* Garante que a imagem inteira apareça sem cortes, adicionando barras se necessário */
-    background-color: #fafafa; /* Fundo neutro caso a imagem não preencha tudo */
-    border-radius: 8px;
-    border: 1px solid #eaeaea;
-}
-
-/* Responsividade para telemóveis: empilhar as fotos em uma coluna */
-@media (max-width: 600px) {
-    .test-photos-grid {
-        grid-template-columns: 1fr;
-    }
-}
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kart à hélice télécommandé — Dionísio Hebo</title>
+<meta name="claude:search" content="Page projet du portfolio GEII : Kart à hélice télécommandé. Propulsion brushless et commande infrarouge au protocole NEC, de l&#x27;émetteur au récepteur. Photos, figures des dossiers techniques et compétences du référentiel validées.">
+<meta name="title-fr" content="Kart à hélice télécommandé — Dionísio Hebo"><meta name="title-en" content="Remote-controlled propeller kart — Dionísio Hebo">
+<meta name="description" content="Portfolio BUT GEII de Dionísio Hebo — électronique et systèmes embarqués (IUT de Bordeaux).">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>try{var l=localStorage.getItem('lang');if(l)document.documentElement.dataset.lang=l}catch(e){}</script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navbar">
-            <a class="brand" href="index.html"><strong>Dionísio Hebo</strong><span>Électronique & Systèmes Embarqués</span></a>
-            <button class="menu-toggle" data-menu-toggle aria-label="Ouvrir le menu">≡</button>
-            <div class="nav-links" data-nav>
-                <a href="index.html">Accueil</a>
-                <a href="about-me.html">Profil</a>
-                <a href="portfolio.html">Compétences GEII</a>
-                <a href="projets-personnels.html">Projets personnels</a>
-                <a href="angola.html">Angola</a>
-                <a href="index.html#contact">Contact</a>
-            </div>
-            <button class="button-outline" data-theme-toggle type="button" style="padding: 10px 14px;">🌙 Mode sombre</button>
-        </nav>
-    </header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="7" y="7" width="26" height="26" rx="4" fill="#0b63b6"/>
+<g stroke="#c9a24a" stroke-width="2.4" stroke-linecap="round"><path d="M13 3v4M20 3v4M27 3v4M13 33v4M20 33v4M27 33v4M3 13h4M3 20h4M3 27h4M33 13h4M33 20h4M33 27h4"/></g>
+<circle cx="14" cy="14" r="2" fill="#fff"/><text x="20" y="25" text-anchor="middle" font-family="Barlow Semi Condensed,sans-serif" font-weight="700" font-size="11" fill="#fff">DH</text></svg><span><b>Dionísio Hebo</b><small><span class="fr">Électronique & systèmes embarqués</span><span class="en">Electronics & embedded systems</span></small></span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Navigation"><a href="index.html"><span class="fr">Accueil</span><span class="en">Home</span></a><a href="competences.html"><span class="fr">Compétences</span><span class="en">Skills</span></a><a href="projets.html" aria-current=page><span class="fr">Projets</span><span class="en">Projects</span></a><a href="projets-personnels.html"><span class="fr">Projets perso</span><span class="en">Side projects</span></a><a href="about-me.html"><span class="fr">Profil</span><span class="en">About</span></a><a href="angola.html"><span class="fr">Angola</span><span class="en">Angola</span></a><a href="contact.html"><span class="fr">Contact</span><span class="en">Contact</span></a></nav>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div>
+</div></header>
+<main>
 
-    <main class="section">
-        <div class="container">
-            <a href="portfolio.html" style="text-decoration: none; font-weight: 600; font-size: 0.9rem; color: #666;">← Retour aux Compétences GEII</a>
-            
-            <div class="surface page-hero" style="margin-top: 20px; padding: 40px;">
-                <span class="eyebrow">Système Embarqué & Motorisation</span>
-                <h1 style="margin-top:16px;">Kart à Hélice Télécommandé</h1>
-                <p class="muted" style="margin-top:16px; max-width:75ch; line-height:1.6;">
-                    Ce projet intègre une chaîne de puissance <strong>Brushless</strong> et une commande sans fil par protocole <strong>Infrarouge (NEC)</strong>. L'objectif est de valider la réactivité du système et la sécurité logicielle en cas de perte de signal.
-                </p>
-                <div class="chip-row" style="margin-top: 20px;">
-                    <span class="tag-tech">Infrarouge NEC</span>
-                    <span class="tag-tech">Moteur Brushless</span>
-                    <span class="tag-tech">Li-Po 3S</span>
-                    <span class="tag-tech">Servomoteur</span>
-                </div>
-            </div>
-
-            <img class="project-visual card" src="assets/projects/kah.jpg" alt="Vue du Kart à Hélice">
-
-            <section id="analyse" class="section-spacing">
-                <h2 class="main-title">Analyse Fonctionnelle</h2>
-                <div class="spec-grid">
-                    <article class="surface" style="padding: 20px;">
-                        <span class="eyebrow">Entrée</span>
-                        <h3>Acquisition IR</h3>
-                        <p class="muted">Réception des ordres via une liaison infrarouge. Décodage des trames pour extraire les consignes de vitesse e de direction.</p>
-                    </article>
-                    <article class="surface" style="padding: 20px;">
-                        <span class="eyebrow">Sortie</span>
-                        <h3>Actionneurs</h3>
-                        <p class="muted">Propulsion par moteur brushless et direction assurée par un servomoteur de précision.</p>
-                    </article>
-                </div>
-                <img src="assets/projects/kah-analyse.png" alt="Schéma d'analyse fonctionnelle du kart" class="section-image">
-            </section>
-
-            <section id="choix-techniques" class="section-spacing" style="margin-top: 40px;">
-                <div class="card" style="padding: 30px;">
-                    <span class="eyebrow">Solutions</span>
-                    <h2>Solutions Techniques</h2>
-                    <p class="muted" style="margin-top: 15px;">
-                        L'exigence Puissance de la part de l'émetteur dit que les trames protocolaires sont emises à l'aide d'un composant d'émission infrarouge. Pour y répondre, nous avons sélectionné un composant d'émission infrarouge de haute quality, assurant une transmission fiable des commandes même dans des conditions de lumière variable.
-                    </p>
-                    <p class="muted" style="margin-top: 15px;">
-                        Le composant choisi est la led infrarouge TSL6200. Cette led a un courant de crête de 200mA pour émettre un signal infrarouge puissant.
-                        Comme le MCU choisi ne peut pas fournir directement le courant nécessaire, nous avons choisi d'intégrer un étage amplificateur à l'aide d'un transistor.
-                    </p>
-                    <p class="muted" style="margin-top: 15px;">
-                        Après avoir analysé les spécifications techniques, nous avons déterminé les valeurs de résistances nécessaires pour le bon fonctionnement du circuit d'émission et nous avons constaté qu'un condensateur est aussi necessaire pour garantir une stabilité du signal.  
-                    </p>
-                    <div class="project-footer">
-                        <a class="button" href="assets/docs/KAH_DDC_EQ22.docx.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDC</a>
-                    </div>
-                </div>
-                <img src="assets/projects/kah-solution3.png" alt="Solutions techniques et composants du kart" class="section-image">
-            </section>
-
-            <section id="essais" class="section-spacing" style="margin-top: 40px;">
-                <h2 class="main-title">Plan de Validation & Essais</h2>
-                <div class="spec-grid">
-                    <article class="surface" style="padding: 20px;">
-                        <h3>Tests du capteur IR dans le récepteur</h3>
-                        <p class="muted">
-                            Dans cet essai, nous avons vérifié la capacité du récepteur à recevoir correctement les trames infrarouges émises par la télécommande. Nous avons utilisé un oscilloscope pour analyser le signal reçu et confirmer que les données étaient interprétées sans erreurs.
-                        </p>
-                        <p class="muted">
-                            Nous avons également utilisé un générateur de table, la telecommande et le recepteur. À l'aide du genérateur de table, nous avons alimenté le récepteur.
-                        </p>
-                        <p class="muted">
-                            Après avoir confirmé que tous les elements du circuit étaient alimentés correctement, nous avons émis des trames de test depuis la télécommande et observé les réponses du récepteur à l'oscilloscope. Les résultats ont montré une réception stable et précise des commandes, validant ainsi la fiabilité de notre solution d'émission/réception infrarouge.
-                        </p>
-                        <p class="muted">
-                            Quand on étudie le fonctionnement du recepteur infrarouge, nous nous rendons compte que le signal réçu est l'enveloppe de l'inverse du signal émis. 
-                            Après avoir vérifié que le signal émis était conforme au protocole NEC, nous avons confirmé que le signal reçu correspondait à nos attentes, avec une amplitude et une forme d'onde cohérentes avec les spécifications du protocole.
-                        </p>
-                        <div class="project-footer">
-                            <a class="button" href="assets/docs/KAH_DDV_EQUIPE_22.docx.pdf" target="_blank" rel="noopener noreferrer">Ouvrir le DDV</a>
-                        </div>
-                    </article>
-                    
-                    
-                </div>
-
-                <div class="test-photos-grid">
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test1.jpg" alt="Test de portée en extérieur">
-        <figcaption class="photo-caption">Carte émettrice</figcaption>
-    </figure>
-
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test2.jpg" alt="Mesure du courant moteur">
-        <figcaption class="photo-caption">Partie réceptrice</figcaption>
-    </figure>
-
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test3.jpg" alt="Vérification du signal IR à l'oscilloscope">
-        <figcaption class="photo-caption">Générateur de table</figcaption>
-    </figure>
-
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test4.jpg" alt="Prototype final en action">
-        <figcaption class="photo-caption">Vérification du signal IR à l'entrée du MCU</figcaption>
-    </figure>
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test5.jpg" alt="Prototype final en action">
-        <figcaption class="photo-caption">Signal IR émis</figcaption>
-    </figure>
-    <figure class="test-photo-item">
-        <img src="assets/projects/kah-test6.jpg" alt="Prototype final en action">
-        <figcaption class="photo-caption">Signal IR reçu</figcaption>
-    </figure>
-</div>
-                
-            </section>
-
-        </div>
-    </main>
-
-    <footer class="footer">
-        <div class="container">Dionísio Hebo — Portfolio Professionnel</div>
-    </footer>
-
-    <script src="app.js"></script>
+<section class="band"><div class="wrap">
+<a class="back" href="projets.html">← <span class="fr">Tous les projets</span><span class="en">All projects</span></a>
+<div class="phero"><div>
+<div class="kicker">SAÉ</div>
+<h1><span class="fr">Kart à hélice télécommandé</span><span class="en">Remote-controlled propeller kart</span></h1>
+<p><span class="fr">Chaîne de puissance brushless et commande sans fil par protocole infrarouge NEC. Objectif : valider la réactivité du système et la sécurité logicielle en cas de perte de signal.</span><span class="en">Brushless power chain and wireless control using the infrared NEC protocol. Goal: validate system responsiveness and software safety when the signal is lost.</span></p>
+<ul class="tags"><li>IR NEC</li><li>Brushless</li><li>Li-Po 3S</li><li>Servomoteur</li></ul>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:14px"><a class="chip c-concevoir" href="competences.html#concevoir"><i></i><span class="fr">Concevoir</span><span class="en">Design</span></a> <a class="chip c-verifier" href="competences.html#verifier"><i></i><span class="fr">Vérifier</span><span class="en">Verify</span></a> <a class="chip c-implanter" href="competences.html#implanter"><i></i><span class="fr">Implanter (ESE)</span><span class="en">Implement (ESE)</span></a></div>
+<div class="btns"><a class="btn" href="assets/docs/Kart_DDC.pdf"><span class="fr">DDC</span><span class="en">Design file</span> ↗</a><a class="btn ghost" href="assets/docs/Kart_DDV.pdf"><span class="fr">DDV</span><span class="en">Validation file</span> ↗</a></div>
+</div><img src="assets/img/kart.jpg" alt="Kart à hélice télécommandé"></div>
+<div class="facts"><div><b>TSAL6200</b><span><span class="fr">LED IR 200 mA crête</span><span class="en">IR LED, 200 mA peak</span></span></div><div><b>NEC</b><span><span class="fr">protocole IR</span><span class="en">IR protocol</span></span></div><div><b>Li-Po 3S</b><span><span class="fr">batterie</span><span class="en">battery</span></span></div><div><b>Brushless</b><span><span class="fr">+ ESC</span><span class="en">+ ESC</span></span></div></div>
+</div></section>
+<nav class="toc" aria-label="Sections"><a href="#analyse"><span class="fr">Analyse</span><span class="en">Analysis</span></a><a href="#solutions"><span class="fr">Solutions</span><span class="en">Solutions</span></a><a href="#fabrication"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></a><a href="#validation"><span class="fr">Validation</span><span class="en">Validation</span></a><a href="#ac"><span class="fr">Compétences validées</span><span class="en">Skills demonstrated</span></a></nav>
+<section class="band" id="analyse"><div class="wrap"><div class="kicker"><span class="fr">Analyse fonctionnelle</span><span class="en">Functional analysis</span></div><h2><span class="fr">De la télécommande aux actionneurs</span><span class="en">From remote control to actuators</span></h2>
+<div class="split"><div><ul class="clean"><li><span class="fr"><b>Entrée — acquisition IR</b> : réception des ordres par liaison infrarouge, puis décodage des trames pour extraire les consignes de vitesse et de direction.</span><span class="en"><b>Input — IR acquisition</b>: orders received over an infrared link, then frames decoded to extract speed and steering set-points.</span></li>
+<li><span class="fr"><b>Sortie — actionneurs</b> : propulsion par moteur brushless et direction par servomoteur.</span><span class="en"><b>Output — actuators</b>: brushless motor propulsion and servo steering.</span></li>
+<li><span class="fr"><b>Sécurité</b> : comportement sûr du logiciel en cas de perte du signal.</span><span class="en"><b>Safety</b>: safe software behaviour when the signal is lost.</span></li></ul></div>
+<figure class="fig-card"><img src="assets/img/kart-analyse.png" alt="Chaîne fonctionnelle du kart." loading="lazy"><figcaption><span class="fr">Chaîne fonctionnelle du kart.</span><span class="en">Functional chain of the kart.</span></figcaption></figure></div></div></section><section class="band alt" id="solutions"><div class="wrap"><div class="kicker"><span class="fr">Solutions</span><span class="en">Solutions</span></div><h2><span class="fr">Un étage d'émission dimensionné</span><span class="en">A sized transmitter stage</span></h2>
+<div class="split"><div><p><span class="fr">L'exigence de puissance de l'émetteur impose d'émettre les trames avec un composant infrarouge fiable, même sous une lumière variable. Nous avons retenu la LED infrarouge <b>TSAL6200</b>, avec un courant de crête de 200 mA.</span><span class="en">The transmitter power requirement means frames must be sent by a reliable infrared component, even under changing light. We chose the <b>TSAL6200</b> infrared LED, with a 200 mA peak current.</span></p>
+<p><span class="fr">Le microcontrôleur ne pouvant pas fournir ce courant, un étage amplificateur à transistor a été ajouté ; les résistances ont été calculées et un condensateur stabilise le signal.</span><span class="en">As the microcontroller cannot supply that current, a transistor amplifier stage was added; resistors were calculated and a capacitor stabilises the signal.</span></p>
+<div class="btns"><a class="btn ghost" href="assets/docs/Kart_DDC.pdf"><span class="fr">Ouvrir le DDC</span><span class="en">Open the design file</span> ↗</a></div></div>
+<figure class="fig-card"><img src="assets/img/kart-solution.png" alt="Étage d&#x27;émission infrarouge à transistor." loading="lazy"><figcaption><span class="fr">Étage d'émission infrarouge à transistor.</span><span class="en">Transistor-driven infrared transmitter stage.</span></figcaption></figure></div></div></section><section class="band" id="fabrication"><div class="wrap"><div class="kicker"><span class="fr">Fabrication</span><span class="en">Manufacturing</span></div><h2><span class="fr">Cartes émettrice et réceptrice</span><span class="en">Transmitter and receiver boards</span></h2>
+<div class="split"><div><p><span class="fr">Deux dossiers de fabrication : un pour la télécommande (émetteur), un pour le récepteur embarqué sur le kart. Implantation, soudure et assemblage de la chaîne de traction (moteur brushless, ESC, batterie Li-Po 3S).</span><span class="en">Two manufacturing files: one for the remote (transmitter), one for the receiver on the kart. Placement, soldering and assembly of the drive chain (brushless motor, ESC, 3S Li-Po battery).</span></p>
+<div class="btns"><a class="btn ghost" href="assets/docs/Kart_DDF_emetteur.pdf"><span class="fr">DDF émetteur</span><span class="en">Transmitter DDF</span> ↗</a><a class="btn ghost" href="assets/docs/Kart_DDF_recepteur.pdf"><span class="fr">DDF récepteur</span><span class="en">Receiver DDF</span> ↗</a></div></div>
+<figure class="fig-card"><img src="assets/img/kart-fabrication.jpg" alt="Fabrication des cartes du kart." loading="lazy"><figcaption><span class="fr">Fabrication des cartes du kart.</span><span class="en">Building the kart boards.</span></figcaption></figure></div></div></section><section class="band alt" id="validation"><div class="wrap"><div class="kicker"><span class="fr">Validation</span><span class="en">Validation</span></div><h2><span class="fr">Plan de validation IR (protocole NEC)</span><span class="en">IR validation plan (NEC protocol)</span></h2>
+<p><span class="fr">Au banc, le récepteur alimenté par le générateur, des trames de test sont émises par la télécommande et observées à l'oscilloscope. Le signal reçu est l'enveloppe inversée du signal émis ; après avoir vérifié que le signal émis respectait le protocole NEC, nous avons confirmé une réception stable et précise des commandes.</span><span class="en">On the bench, with the receiver powered by the supply, test frames were sent from the remote and observed on the oscilloscope. The received signal is the inverted envelope of the transmitted one; after checking the transmitted signal followed the NEC protocol, we confirmed stable and accurate command reception.</span></p>
+<div class="grid g3"><figure class="fig-card"><img src="assets/img/kart-test1.jpg" alt="Carte émettrice" loading="lazy"><figcaption><span class="fr">Carte émettrice</span><span class="en">Transmitter board</span></figcaption></figure><figure class="fig-card"><img src="assets/img/kart-test2.jpg" alt="Partie réceptrice" loading="lazy"><figcaption><span class="fr">Partie réceptrice</span><span class="en">Receiver side</span></figcaption></figure><figure class="fig-card"><img src="assets/img/kart-test3.jpg" alt="Générateur de table" loading="lazy"><figcaption><span class="fr">Générateur de table</span><span class="en">Bench power supply</span></figcaption></figure><figure class="fig-card"><img src="assets/img/kart-test4.jpg" alt="Vérification du signal IR à l&#x27;entrée du MCU" loading="lazy"><figcaption><span class="fr">Vérification du signal IR à l'entrée du MCU</span><span class="en">Checking the IR signal at the MCU input</span></figcaption></figure><figure class="fig-card"><img src="assets/img/kart-test5.jpg" alt="Signal IR émis" loading="lazy"><figcaption><span class="fr">Signal IR émis</span><span class="en">Transmitted IR signal</span></figcaption></figure><figure class="fig-card"><img src="assets/img/kart-test6.jpg" alt="Signal IR reçu" loading="lazy"><figcaption><span class="fr">Signal IR reçu</span><span class="en">Received IR signal</span></figcaption></figure></div>
+<div class="split" style="margin-top:18px"><figure class="fig-card"><img src="assets/img/kart-ddv-synthese.png" alt="Synthèse des exigences vérifiées pour l&#x27;émetteur (extrait du DDV)." loading="lazy"><figcaption><span class="fr">Synthèse des exigences vérifiées pour l'émetteur (extrait du DDV).</span><span class="en">Summary of verified transmitter requirements (from the validation file).</span></figcaption></figure><p><span class="fr">Chaque exigence de l'émetteur est reliée à un essai et à un statut (conforme / non conforme) dans le dossier de validation.</span><span class="en">Each transmitter requirement is linked to a test and a status (compliant / non-compliant) in the validation file.</span></p></div>
+<div class="btns"><a class="btn" href="assets/docs/Kart_DDV.pdf"><span class="fr">Ouvrir le DDV</span><span class="en">Open the validation file</span> ↗</a></div></div></section>
+<section class="band alt" id="ac"><div class="wrap">
+<div class="kicker"><span class="fr">Référentiel BUT GEII</span><span class="en">BUT GEII framework</span></div>
+<h2><span class="fr">Apprentissages critiques démontrés</span><span class="en">Critical learning outcomes demonstrated</span></h2>
+<p class="muted"><span class="fr">Chaque ligne renvoie à un apprentissage critique du référentiel de compétences, prouvé par ce projet.</span><span class="en">Each line points to a learning outcome of the skills framework, evidenced by this project.</span></p>
+<div class="grid g2"><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.01</b> · <span class="fr">Produire une analyse fonctionnelle d'un système simple</span><span class="en">Produce a functional analysis of a simple system</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.02</b> · <span class="fr">Réaliser un prototype pour des solutions techniques matériel et/ou logiciel</span><span class="en">Build a prototype for hardware and/or software solutions</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC11.03</b> · <span class="fr">Rédiger un dossier de fabrication à partir d'un dossier de conception</span><span class="en">Write a manufacturing file from a design file</span></div><div class="proof c-concevoir" style="--c:#e3262d"><b>AC21.01</b> · <span class="fr">Proposer des solutions techniques liées à l'analyse fonctionnelle</span><span class="en">Propose technical solutions that follow the functional analysis</span></div><div class="proof c-verifier" style="--c:#f39a4b"><b>AC12.01</b> · <span class="fr">Appliquer une procédure d'essais</span><span class="en">Apply a test procedure</span></div><div class="proof c-implanter" style="--c:#16a04b"><b>AC24.01ESE</b> · <span class="fr">Appliquer une procédure de fabrication pour implanter les composants matériels et/ou logiciels dans un système</span><span class="en">Apply a manufacturing procedure to implement hardware and/or software components in a system</span></div></div>
+<div class="btns"><a class="btn" href="competences.html"><span class="fr">Voir la matrice complète</span><span class="en">See the full matrix</span></a></div>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap">
+<span>Dionísio Hebo — <span class="fr">Portfolio BUT GEII, IUT de Bordeaux</span><span class="en">BUT GEII portfolio, IUT de Bordeaux</span></span>
+<span><a href="https://www.linkedin.com/in/dionisio-hebo">LinkedIn</a><a href="https://github.com/armdionisio">GitHub</a><a href="assets/docs/cv_dionisio.pdf">CV</a><a href="contact.html">Contact</a></span>
+</div></footer>
+<script src="assets/app.js"></script>
 </body>
 </html>
